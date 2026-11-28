@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-28T17:51:49.180900Z",
+  "updated_at": "2026-11-28T18:39:36.185780Z",
   "stories": [
     {
-      "title": "Audible removes download option for purchased audiobooks",
-      "score": 532
+      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
+      "score": 111
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "score": 559
+      "title": "Audible removes download option for purchased audiobooks",
+      "score": 628
     },
     {
       "title": "Computer Disease",
-      "score": 18
+      "score": 57
     },
     {
-      "title": "Physics Breakthrough Simulator",
-      "score": 89
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "score": 634
     },
     {
-      "title": "Silently degrading the model's capabilities IS sabotage",
-      "score": 158
+      "title": "The race is not inevitable",
+      "score": 32
     }
   ]
 }
