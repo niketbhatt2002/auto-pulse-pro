@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-28T18:39:36.185780Z",
+  "updated_at": "2026-11-28T21:36:47.502753Z",
   "stories": [
     {
-      "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-      "score": 111
+      "title": "Moratorium",
+      "score": 391
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "score": 122
     },
     {
       "title": "Audible removes download option for purchased audiobooks",
-      "score": 628
+      "score": 843
     },
     {
-      "title": "Computer Disease",
-      "score": 57
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "score": 52
     },
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "score": 634
-    },
-    {
-      "title": "The race is not inevitable",
-      "score": 32
+      "title": "Computer Disease (2020)",
+      "score": 152
     }
   ]
 }
