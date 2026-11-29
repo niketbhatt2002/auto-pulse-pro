@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T16:39:11.801301Z",
+  "updated_at": "2026-11-29T17:32:44.298449Z",
   "stories": [
     {
+      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
+      "score": 25
+    },
+    {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "score": 390
+      "score": 452
     },
     {
       "title": "Your family should have a shared two-factor authentication code",
-      "score": 117
+      "score": 167
     },
     {
       "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-      "score": 28
+      "score": 59
     },
     {
       "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "score": 98
-    },
-    {
-      "title": "Google account banned due to Gemini usage",
-      "score": 355
+      "score": 116
     }
   ]
 }
