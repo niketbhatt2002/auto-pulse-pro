@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T15:58:11.722110Z",
+  "updated_at": "2026-11-29T16:39:11.801301Z",
   "stories": [
     {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "score": 350
+      "score": 390
     },
     {
       "title": "Your family should have a shared two-factor authentication code",
-      "score": 72
+      "score": 117
+    },
+    {
+      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
+      "score": 28
     },
     {
       "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "score": 85
+      "score": 98
     },
     {
       "title": "Google account banned due to Gemini usage",
-      "score": 274
-    },
-    {
-      "title": "Disk Utility needs loving care and attention",
-      "score": 87
+      "score": 355
     }
   ]
 }
