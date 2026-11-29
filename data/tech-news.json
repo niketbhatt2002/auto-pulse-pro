@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T17:32:44.298449Z",
+  "updated_at": "2026-11-29T18:22:54.593464Z",
   "stories": [
     {
-      "title": "Claude can directly insert backdoors in VLMs using weight-space programming",
-      "score": 25
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "score": 84
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "score": 54
+    },
+    {
+      "title": "Microplastics in Household Dust",
+      "score": 23
     },
     {
       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "score": 452
+      "score": 482
     },
     {
-      "title": "Your family should have a shared two-factor authentication code",
-      "score": 167
-    },
-    {
-      "title": "Perplexity and Cloudflare Decision Models Carry China Bias",
-      "score": 59
-    },
-    {
-      "title": "Borland's DOS compilers, rebuilt from their own binaries",
-      "score": 116
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "score": 20
     }
   ]
 }
