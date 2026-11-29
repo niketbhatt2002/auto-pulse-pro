@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T03:36:02.214718Z",
+  "updated_at": "2026-11-29T14:54:06.692366Z",
   "repos": [
     {
       "name": "Marvisak/VIctory",
-      "stars": 14182
+      "stars": 14289
     },
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
-      "stars": 7196
-    },
-    {
-      "name": "fxceless/victory-fork",
-      "stars": 3386
-    },
-    {
-      "name": "ProjectLeonida/mandy",
-      "stars": 3300
+      "stars": 8364
     },
     {
       "name": "alesha-pro/llm.asm",
-      "stars": 3072
+      "stars": 3454
+    },
+    {
+      "name": "ProjectLeonida/mandy",
+      "stars": 3452
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "stars": 3396
     }
   ]
 }
