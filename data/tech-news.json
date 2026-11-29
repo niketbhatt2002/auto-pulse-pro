@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-28T22:37:43.301150Z",
+  "updated_at": "2026-11-29T01:04:05.288987Z",
   "stories": [
     {
+      "title": "PocketBase has moved off GitHub",
+      "score": 131
+    },
+    {
       "title": "Show HN: I made a tiny live replica of SFO",
-      "score": 126
+      "score": 258
     },
     {
       "title": "Audible removes download option for purchased audiobooks",
-      "score": 920
-    },
-    {
-      "title": "Computer Disease (2020)",
-      "score": 162
+      "score": 1059
     },
     {
       "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "score": 864
+      "score": 902
     },
     {
-      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
-      "score": 121
+      "title": "Computer Disease (2020)",
+      "score": 194
     }
   ]
 }
