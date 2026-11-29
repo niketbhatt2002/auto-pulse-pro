@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T18:22:54.593464Z",
+  "updated_at": "2026-11-29T18:58:47.194034Z",
   "stories": [
     {
       "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "score": 84
+      "score": 104
     },
     {
       "title": "If you want failover to work well, use it often",
-      "score": 54
-    },
-    {
-      "title": "Microplastics in Household Dust",
-      "score": 23
-    },
-    {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "score": 482
+      "score": 93
     },
     {
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "score": 20
+      "score": 56
+    },
+    {
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "score": 500
+    },
+    {
+      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+      "score": 37
     }
   ]
 }
