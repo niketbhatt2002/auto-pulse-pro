@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T18:58:47.194034Z",
+  "updated_at": "2026-11-29T21:36:53.709974Z",
   "stories": [
     {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "score": 104
+      "title": "Why I can't sell you a \u20ac1 email inbox",
+      "score": 436
     },
     {
       "title": "If you want failover to work well, use it often",
-      "score": 93
+      "score": 195
+    },
+    {
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "score": 163
+    },
+    {
+      "title": "How the US Economy Works \u2013 an interactive map",
+      "score": 42
     },
     {
       "title": "Nearly 2B credentials exposed in a publicly accessible database",
-      "score": 56
-    },
-    {
-      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-      "score": 500
-    },
-    {
-      "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
-      "score": 37
+      "score": 135
     }
   ]
 }
