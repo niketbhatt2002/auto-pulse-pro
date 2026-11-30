@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-29T22:55:52.373890Z",
+  "updated_at": "2026-11-30T01:49:59.901982Z",
   "stories": [
     {
-      "title": "MIT cryptography workshop had a panel on \"Understanding the Anthropic results\"",
-      "score": 122
+      "title": "Claude and I found a dwarf planet candidate",
+      "score": 107
     },
     {
-      "title": "Why I can't sell you a \u20ac1 email inbox",
-      "score": 549
+      "title": "Post-Quantum Encryption Adoption",
+      "score": 63
     },
     {
-      "title": "How the US Economy Works \u2013 an interactive map",
-      "score": 96
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "score": 42
     },
     {
       "title": "If you want failover to work well, use it often",
-      "score": 228
+      "score": 295
     },
     {
-      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-      "score": 175
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "score": 188
     }
   ]
 }
