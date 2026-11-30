@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T19:53:45.382686Z",
+  "updated_at": "2026-11-30T20:41:48.507146Z",
   "stories": [
     {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "score": 626
-    },
-    {
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "score": 169
+      "score": 280
     },
     {
       "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "score": 60
+      "score": 108
     },
     {
-      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-      "score": 411
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "score": 668
     },
     {
-      "title": "A 5090 has more transistors than existed on the planet in 1968",
-      "score": 154
+      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "score": 57
+    },
+    {
+      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
+      "score": 29
     }
   ]
 }
