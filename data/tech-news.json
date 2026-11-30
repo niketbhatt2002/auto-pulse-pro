@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T22:13:14.375739Z",
+  "updated_at": "2026-11-30T22:59:34.711762Z",
   "stories": [
     {
-      "title": "Behringer shuts down its German development center after 37 Years",
-      "score": 142
-    },
-    {
       "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "score": 121
+      "score": 201
     },
     {
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "score": 413
+      "score": 459
     },
     {
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "score": 728
+      "score": 747
     },
     {
       "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-      "score": 82
+      "score": 117
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "score": 49
     }
   ]
 }
