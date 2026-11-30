@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T04:03:26.522540Z",
+  "updated_at": "2026-11-30T18:04:37.005160Z",
   "stories": [
     {
-      "title": "Claude and I found a dwarf planet candidate",
-      "score": 210
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "score": 458
     },
     {
-      "title": "Post-Quantum Encryption Adoption",
-      "score": 146
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "score": 363
     },
     {
-      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "score": 301
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "score": 54
     },
     {
-      "title": "If you want failover to work well, use it often",
-      "score": 330
+      "title": "Roc version 0.1.0, eight years in the making",
+      "score": 319
     },
     {
-      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
-      "score": 40
+      "title": "Compare AI models side by side in a spreadsheet format",
+      "score": 10
     }
   ]
 }
