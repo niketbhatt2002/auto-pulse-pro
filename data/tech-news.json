@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T20:41:48.507146Z",
+  "updated_at": "2026-11-30T22:13:14.375739Z",
   "stories": [
     {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "score": 280
+      "title": "Behringer shuts down its German development center after 37 Years",
+      "score": 142
     },
     {
-      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
-      "score": 108
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "score": 121
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "score": 413
     },
     {
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "score": 668
-    },
-    {
-      "title": "Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "score": 57
+      "score": 728
     },
     {
       "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-      "score": 29
+      "score": 82
     }
   ]
 }
