@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T22:59:34.711762Z",
+  "updated_at": "2026-11-30T23:54:01.669337Z",
   "stories": [
     {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "score": 150
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "score": 79
+    },
+    {
       "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "score": 201
+      "score": 250
+    },
+    {
+      "title": "Best Buy will officially sell physical media in stores again",
+      "score": 25
     },
     {
       "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "score": 459
-    },
-    {
-      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
-      "score": 747
-    },
-    {
-      "title": "Quantum Quasi-polynomial algorithms for lattice problems",
-      "score": 117
-    },
-    {
-      "title": "Usb2shell: Root on Linux from a USB Plug-In",
-      "score": 49
+      "score": 490
     }
   ]
 }
