@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T01:49:59.901982Z",
+  "updated_at": "2026-11-30T04:03:26.522540Z",
   "stories": [
     {
       "title": "Claude and I found a dwarf planet candidate",
-      "score": 107
+      "score": 210
     },
     {
       "title": "Post-Quantum Encryption Adoption",
-      "score": 63
-    },
-    {
-      "title": "Cyanobacterium can adapt to simulated Martian conditions",
-      "score": 42
-    },
-    {
-      "title": "If you want failover to work well, use it often",
-      "score": 295
+      "score": 146
     },
     {
       "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-      "score": 188
+      "score": 301
+    },
+    {
+      "title": "If you want failover to work well, use it often",
+      "score": 330
+    },
+    {
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "score": 40
     }
   ]
 }
