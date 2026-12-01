@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-01T07:21:46.472295Z",
+  "updated_at": "2026-12-01T09:17:09.660015Z",
   "stories": [
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "score": 549
+      "title": "Pegasus spyware maker registers as a Canadian lobby",
+      "score": 92
     },
     {
-      "title": "Best Buy will officially sell physical media in stores again",
-      "score": 358
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "score": 615
+    },
+    {
+      "title": "C++ Needs to Catch Up, and Fast",
+      "score": 31
+    },
+    {
+      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
+      "score": 405
     },
     {
       "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "score": 96
-    },
-    {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "score": 241
-    },
-    {
-      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "score": 121
+      "score": 143
     }
   ]
 }
