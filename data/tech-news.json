@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-01T04:32:24.484783Z",
+  "updated_at": "2026-12-01T07:21:46.472295Z",
   "stories": [
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "score": 414
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "score": 549
     },
     {
       "title": "Best Buy will officially sell physical media in stores again",
-      "score": 267
+      "score": 358
+    },
+    {
+      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+      "score": 96
     },
     {
       "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "score": 202
-    },
-    {
-      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "score": 364
+      "score": 241
     },
     {
       "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
-      "score": 62
+      "score": 121
     }
   ]
 }
