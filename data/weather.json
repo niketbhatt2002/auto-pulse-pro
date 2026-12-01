@@ -1,6 +1,4 @@
 {
-  "updated_at": "2026-11-30T23:54:01.919888Z",
-  "location": "Toronto, ON",
-  "temperature_c": 2.9,
-  "weather_code": 1
+  "updated_at": "2026-12-01T04:48:32.242858Z",
+  "error": "fetch failed"
 }

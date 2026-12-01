@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T23:54:02.328908Z",
+  "updated_at": "2026-12-01T04:48:32.713600Z",
   "repos": [
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
-      "stars": 10856
+      "stars": 11021
     },
     {
       "name": "alesha-pro/llm.asm",
-      "stars": 4196
-    },
-    {
-      "name": "nexu-io/opengame",
-      "stars": 4102
+      "stars": 4280
     },
     {
       "name": "Reukix/Reloc",
-      "stars": 4031
+      "stars": 4236
     },
     {
-      "name": "fxceless/victory-fork",
-      "stars": 3394
+      "name": "nexu-io/opengame",
+      "stars": 4215
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "stars": 3365
     }
   ]
 }

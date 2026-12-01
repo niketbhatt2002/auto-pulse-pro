@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-11-30T23:54:01.669337Z",
+  "updated_at": "2026-12-01T04:32:24.484783Z",
   "stories": [
     {
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "score": 150
-    },
-    {
-      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
-      "score": 79
-    },
-    {
-      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
-      "score": 250
+      "score": 414
     },
     {
       "title": "Best Buy will officially sell physical media in stores again",
-      "score": 25
+      "score": 267
     },
     {
-      "title": "Cryptanalytic result from Anthropic: paper title leaked",
-      "score": 490
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "score": 202
+    },
+    {
+      "title": "CrowdGPT \u2013 A Collaboratively Trained AI",
+      "score": 364
+    },
+    {
+      "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+      "score": 62
     }
   ]
 }
