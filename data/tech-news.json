@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-01T09:17:09.660015Z",
+  "updated_at": "2026-12-01T11:38:14.168992Z",
   "stories": [
     {
-      "title": "Pegasus spyware maker registers as a Canadian lobby",
-      "score": 92
+      "title": "Bob's Company",
+      "score": 97
     },
     {
       "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "score": 615
-    },
-    {
-      "title": "C++ Needs to Catch Up, and Fast",
-      "score": 31
+      "score": 685
     },
     {
       "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "score": 405
+      "score": 452
     },
     {
       "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "score": 143
+      "score": 182
+    },
+    {
+      "title": "Hetzner Inference API",
+      "score": 209
     }
   ]
 }
