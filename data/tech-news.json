@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T06:41:47.847345Z",
+  "updated_at": "2026-12-02T07:23:23.943689Z",
   "stories": [
     {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "score": 1287
+      "score": 1332
     },
     {
       "title": "TinyGo 0.45.0 Released",
-      "score": 72
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "score": 106
-    },
-    {
-      "title": "OpenMono: The open-source mono font",
       "score": 91
     },
     {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "score": 133
+    },
+    {
       "title": "Cognitive Surrender \u2013 Addyosmani.com",
-      "score": 48
+      "score": 70
+    },
+    {
+      "title": "OpenMono: The open-source mono font",
+      "score": 108
     }
   ]
 }
