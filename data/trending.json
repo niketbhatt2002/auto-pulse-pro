@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T03:52:41.913470Z",
+  "updated_at": "2026-12-02T05:16:52.507506Z",
   "repos": [
     {
       "name": "QuixiAI/nvdriver",
-      "stars": 4346
+      "stars": 4447
     },
     {
       "name": "gary23w/f-ck_data_brokers",
-      "stars": 3731
+      "stars": 3772
     },
     {
       "name": "readmet3xt-lab/foxhound",
-      "stars": 2863
+      "stars": 2893
     },
     {
       "name": "sol1560/Captae",
-      "stars": 1690
+      "stars": 1702
     },
     {
-      "name": "beautifulrem/tdl-next",
-      "stars": 1536
+      "name": "Nwflower/Reims-Go",
+      "stars": 1554
     }
   ]
 }

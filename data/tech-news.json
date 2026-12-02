@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T03:52:41.206356Z",
+  "updated_at": "2026-12-02T05:16:51.926894Z",
   "stories": [
     {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "score": 1121
+      "score": 1204
     },
     {
       "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
-      "score": 85
+      "score": 150
     },
     {
       "title": "Repository Is Maintained by the New Official Heretic Community",
-      "score": 29
+      "score": 75
     },
     {
-      "title": "Advent of Code 2026",
-      "score": 421
+      "title": "OpenMono: The open-source mono font",
+      "score": 54
     },
     {
-      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "score": 178
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "score": 66
     }
   ]
 }
