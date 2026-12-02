@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T15:58:09.635247Z",
+  "updated_at": "2026-12-02T18:04:20.092330Z",
   "stories": [
     {
-      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
-      "score": 423
+      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+      "score": 597
     },
     {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "score": 76
+      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "score": 494
+    },
+    {
+      "title": "Subminute CI",
+      "score": 16
+    },
+    {
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "score": 21
     },
     {
       "title": "Don't Trust People Who Talk Like This",
-      "score": 453
-    },
-    {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "score": 1673
-    },
-    {
-      "title": "Objections to \"AI\"",
-      "score": 263
+      "score": 645
     }
   ]
 }
