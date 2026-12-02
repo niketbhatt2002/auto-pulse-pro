@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-01T11:38:14.168992Z",
+  "updated_at": "2026-12-02T00:55:11.158549Z",
   "stories": [
     {
-      "title": "Bob's Company",
-      "score": 97
+      "title": "Warren Buffett has died",
+      "score": 800
     },
     {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "score": 685
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "score": 903
     },
     {
-      "title": "Best Buy Putting 4K UHD Discs Back on Store Shelves",
-      "score": 452
+      "title": "Advent of Code 2026",
+      "score": 344
     },
     {
-      "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
-      "score": 182
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "score": 115
     },
     {
-      "title": "Hetzner Inference API",
-      "score": 209
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "score": 416
     }
   ]
 }
