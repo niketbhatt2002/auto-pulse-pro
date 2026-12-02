@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T00:55:11.158549Z",
+  "updated_at": "2026-12-02T03:52:41.206356Z",
   "stories": [
     {
-      "title": "Warren Buffett has died",
-      "score": 800
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "score": 1121
     },
     {
-      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "score": 903
+      "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
+      "score": 85
+    },
+    {
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "score": 29
     },
     {
       "title": "Advent of Code 2026",
-      "score": 344
+      "score": 421
     },
     {
       "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-      "score": 115
-    },
-    {
-      "title": "Ty 1.0: Fast Python type checker and language server",
-      "score": 416
+      "score": 178
     }
   ]
 }
