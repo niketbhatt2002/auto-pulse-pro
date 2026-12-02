@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T12:19:15.685364Z",
+  "updated_at": "2026-12-02T14:12:04.098665Z",
   "stories": [
     {
       "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
-      "score": 210
+      "score": 324
+    },
+    {
+      "title": "Don't Trust People Who Talk Like This",
+      "score": 167
     },
     {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-      "score": 1543
+      "score": 1617
     },
     {
       "title": "TinyGo 0.45.0",
-      "score": 200
+      "score": 234
     },
     {
-      "title": "OpenMono: The open-source mono font",
-      "score": 222
-    },
-    {
-      "title": "Code-driven AI illustrations are more useful than images from image models",
-      "score": 273
+      "title": "Advent of Code 2026",
+      "score": 606
     }
   ]
 }
