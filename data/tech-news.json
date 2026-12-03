@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T09:40:58.318539Z",
+  "updated_at": "2026-12-03T11:06:52.613201Z",
   "stories": [
     {
+      "title": "Anatomy of an AI Kill Chain",
+      "score": 148
+    },
+    {
       "title": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 2247
+      "score": 2319
     },
     {
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "score": 793
+      "score": 830
     },
     {
-      "title": "Anatomy of an AI Kill Chain",
-      "score": 33
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "score": 48
     },
     {
       "title": "What to Make of the NSA Advisory",
-      "score": 895
-    },
-    {
-      "title": "Agent harnesses need their eBPF",
-      "score": 153
+      "score": 937
     }
   ]
 }
