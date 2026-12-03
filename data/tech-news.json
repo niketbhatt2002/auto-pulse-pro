@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T08:36:39.792892Z",
+  "updated_at": "2026-12-03T09:40:58.318539Z",
   "stories": [
     {
       "title": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 2154
+      "score": 2247
     },
     {
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "score": 737
+      "score": 793
+    },
+    {
+      "title": "Anatomy of an AI Kill Chain",
+      "score": 33
     },
     {
       "title": "What to Make of the NSA Advisory",
-      "score": 844
+      "score": 895
     },
     {
       "title": "Agent harnesses need their eBPF",
-      "score": 124
-    },
-    {
-      "title": "The E-ink Computing Challenge",
-      "score": 147
+      "score": 153
     }
   ]
 }
