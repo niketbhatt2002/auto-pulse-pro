@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T13:04:27.762781Z",
+  "updated_at": "2026-12-03T16:22:27.391163Z",
   "stories": [
     {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "score": 187
+    },
+    {
       "title": "Cloudflare will be fully post-quantum in 2027",
-      "score": 95
+      "score": 409
+    },
+    {
+      "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
+      "score": 941
+    },
+    {
+      "title": "Transferring Human Thoughts into Qwen",
+      "score": 82
     },
     {
       "title": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 2414
-    },
-    {
-      "title": "Anatomy of an AI Kill Chain",
-      "score": 285
-    },
-    {
-      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
-      "score": 41
-    },
-    {
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "score": 104
+      "score": 2577
     }
   ]
 }
