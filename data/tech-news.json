@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T12:08:59.515377Z",
+  "updated_at": "2026-12-03T13:04:27.762781Z",
   "stories": [
     {
-      "title": "Anatomy of an AI Kill Chain",
-      "score": 233
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "score": 95
     },
     {
       "title": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 2366
+      "score": 2414
     },
     {
-      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "score": 85
+      "title": "Anatomy of an AI Kill Chain",
+      "score": 285
     },
     {
       "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
-      "score": 26
+      "score": 41
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "score": 856
+      "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
+      "score": 104
     }
   ]
 }
