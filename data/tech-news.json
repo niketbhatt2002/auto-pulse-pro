@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T16:22:27.391163Z",
+  "updated_at": "2026-12-03T18:31:18.445001Z",
   "stories": [
     {
-      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
-      "score": 187
+      "title": "Prelude 9B open European model",
+      "score": 145
+    },
+    {
+      "title": "Laravel for COBOL",
+      "score": 186
+    },
+    {
+      "title": "How Far Behind Are Open-Weight Models?",
+      "score": 168
     },
     {
       "title": "Cloudflare will be fully post-quantum in 2027",
-      "score": 409
+      "score": 583
     },
     {
-      "title": "I wish we\u2019d stop talking about how we\u2019re going to cure cancer",
-      "score": 941
-    },
-    {
-      "title": "Transferring Human Thoughts into Qwen",
-      "score": 82
-    },
-    {
-      "title": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 2577
+      "title": "Introducing MiniMax M4",
+      "score": 203
     }
   ]
 }
