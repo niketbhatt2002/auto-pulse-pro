@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T11:06:52.613201Z",
+  "updated_at": "2026-12-03T12:08:59.515377Z",
   "stories": [
     {
       "title": "Anatomy of an AI Kill Chain",
-      "score": 148
+      "score": 233
     },
     {
       "title": "NSA advises immediate transition to post-quantum cryptography",
-      "score": 2319
-    },
-    {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "score": 830
+      "score": 2366
     },
     {
       "title": "Show HN: misa77 \u2013 Up to 3x faster decompression than zstd, with better ratios",
-      "score": 48
+      "score": 85
     },
     {
-      "title": "What to Make of the NSA Advisory",
-      "score": 937
+      "title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV)",
+      "score": 26
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "score": 856
     }
   ]
 }

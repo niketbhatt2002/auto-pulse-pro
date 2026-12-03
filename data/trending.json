@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T11:06:53.278252Z",
+  "updated_at": "2026-12-03T12:24:56.417599Z",
   "repos": [
     {
       "name": "QuixiAI/nvdriver",
-      "stars": 5978
+      "stars": 6017
     },
     {
       "name": "wrong-nebula/forma",
-      "stars": 2635
+      "stars": 2851
     },
     {
       "name": "Nwflower/Reims-Go",
-      "stars": 1926
-    },
-    {
-      "name": "lobomfz/VIctory-xmem",
-      "stars": 1660
+      "stars": 1950
     },
     {
       "name": "mxhm11cr/WSM",
-      "stars": 1572
+      "stars": 1682
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "stars": 1682
     }
   ]
 }
