@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T18:31:18.445001Z",
+  "updated_at": "2026-12-03T20:26:40.047816Z",
   "stories": [
     {
       "title": "Prelude 9B open European model",
-      "score": 145
+      "score": 429
     },
     {
-      "title": "Laravel for COBOL",
-      "score": 186
+      "title": "NixOS 26.11 Released",
+      "score": 88
     },
     {
       "title": "How Far Behind Are Open-Weight Models?",
-      "score": 168
+      "score": 317
     },
     {
-      "title": "Cloudflare will be fully post-quantum in 2027",
-      "score": 583
+      "title": "Laravel for COBOL",
+      "score": 287
     },
     {
-      "title": "Introducing MiniMax M4",
-      "score": 203
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "score": 119
     }
   ]
 }
