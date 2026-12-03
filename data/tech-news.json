@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T20:26:40.047816Z",
+  "updated_at": "2026-12-03T22:02:00.341277Z",
   "stories": [
     {
       "title": "Prelude 9B open European model",
-      "score": 429
+      "score": 602
     },
     {
-      "title": "NixOS 26.11 Released",
-      "score": 88
+      "title": "NixOS 26.11",
+      "score": 223
+    },
+    {
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "score": 65
     },
     {
       "title": "How Far Behind Are Open-Weight Models?",
-      "score": 317
+      "score": 398
     },
     {
-      "title": "Laravel for COBOL",
-      "score": 287
-    },
-    {
-      "title": "Post-quantum key exchange in Tailscale v1.106",
-      "score": 119
+      "title": "Rex is now available to everyone",
+      "score": 468
     }
   ]
 }
