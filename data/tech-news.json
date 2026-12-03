@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-02T18:04:20.092330Z",
+  "updated_at": "2026-12-03T06:01:52.443751Z",
   "stories": [
     {
-      "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-      "score": 597
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "score": 1903
     },
     {
-      "title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
-      "score": 494
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "score": 624
     },
     {
-      "title": "Subminute CI",
-      "score": 16
+      "title": "Agent harnesses need their eBPF",
+      "score": 56
     },
     {
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "score": 21
+      "title": "What to Make of the NSA Advisory",
+      "score": 735
     },
     {
-      "title": "Don't Trust People Who Talk Like This",
-      "score": 645
+      "title": "The E-ink Computing Challenge",
+      "score": 96
     }
   ]
 }
