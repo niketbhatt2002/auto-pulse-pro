@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-04T11:28:50.040926Z",
+  "updated_at": "2026-12-04T14:11:58.048393Z",
   "stories": [
     {
       "title": "How I almost found the eMudhra d=4 Private Key",
-      "score": 103
+      "score": 210
     },
     {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "score": 277
+      "title": "Why Aren't We Working Less?",
+      "score": 102
     },
     {
       "title": "An OS with no threads: The Actor Model",
-      "score": 44
+      "score": 140
     },
     {
-      "title": "Avoiding embarrassment is getting expensive",
-      "score": 93
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "score": 366
     },
     {
-      "title": "I quit big tech to build with AI",
-      "score": 625
+      "title": "Got PQC?",
+      "score": 35
     }
   ]
 }
