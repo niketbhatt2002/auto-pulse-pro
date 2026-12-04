@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-04T16:34:28.202866Z",
+  "updated_at": "2026-12-04T17:49:10.201911Z",
   "stories": [
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 44
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "score": 44
-    },
-    {
-      "title": "Got PQC?",
-      "score": 175
-    },
-    {
-      "title": "HN Jobs Trends",
-      "score": 14
+      "score": 256
     },
     {
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "score": 25
+      "score": 110
+    },
+    {
+      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+      "score": 48
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "score": 84
+    },
+    {
+      "title": "Icewind Dale",
+      "score": 20
     }
   ]
 }
