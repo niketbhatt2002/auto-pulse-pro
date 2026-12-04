@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-04T17:49:10.201911Z",
+  "updated_at": "2026-12-04T18:32:42.163858Z",
   "stories": [
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 256
+      "score": 337
+    },
+    {
+      "title": "Anthropic's Claude Still Falls for Old Jailbreak Exploits",
+      "score": 37
     },
     {
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "score": 110
-    },
-    {
-      "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
-      "score": 48
-    },
-    {
-      "title": "Wax: A User-Friendly Syntax for WebAssembly",
-      "score": 84
+      "score": 149
     },
     {
       "title": "Icewind Dale",
-      "score": 20
+      "score": 60
+    },
+    {
+      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+      "score": 28
     }
   ]
 }
