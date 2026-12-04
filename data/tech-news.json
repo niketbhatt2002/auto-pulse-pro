@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-04T19:34:36.281819Z",
+  "updated_at": "2026-12-04T21:53:11.820026Z",
   "stories": [
     {
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 435
+      "score": 611
     },
     {
       "title": "Claude still falls for old jailbreak exploits",
-      "score": 108
+      "score": 206
     },
     {
-      "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
-      "score": 73
+      "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+      "score": 153
+    },
+    {
+      "title": "Into which trinitarian heresy hath ye fallen?",
+      "score": 224
     },
     {
       "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "score": 199
-    },
-    {
-      "title": "Icewind Dale",
-      "score": 94
+      "score": 285
     }
   ]
 }
