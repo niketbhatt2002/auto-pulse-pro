@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T22:02:00.341277Z",
+  "updated_at": "2026-12-04T11:28:50.040926Z",
   "stories": [
     {
-      "title": "Prelude 9B open European model",
-      "score": 602
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "score": 103
     },
     {
-      "title": "NixOS 26.11",
-      "score": 223
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "score": 277
     },
     {
-      "title": "Redmond WA Police secretly implemented AI mass surveillance",
-      "score": 65
+      "title": "An OS with no threads: The Actor Model",
+      "score": 44
     },
     {
-      "title": "How Far Behind Are Open-Weight Models?",
-      "score": 398
+      "title": "Avoiding embarrassment is getting expensive",
+      "score": 93
     },
     {
-      "title": "Rex is now available to everyone",
-      "score": 468
+      "title": "I quit big tech to build with AI",
+      "score": 625
     }
   ]
 }

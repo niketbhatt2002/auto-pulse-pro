@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-03T22:02:00.930647Z",
+  "updated_at": "2026-12-04T11:28:50.870837Z",
   "repos": [
     {
-      "name": "QuixiAI/nvdriver",
-      "stars": 6269
-    },
-    {
       "name": "wrong-nebula/forma",
-      "stars": 4739
+      "stars": 6535
     },
     {
       "name": "mxhm11cr/WSM",
-      "stars": 2105
+      "stars": 2712
     },
     {
       "name": "Nwflower/Reims-Go",
-      "stars": 2009
+      "stars": 2184
     },
     {
       "name": "lobomfz/VIctory-xmem",
-      "stars": 1830
+      "stars": 1961
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "stars": 1172
     }
   ]
 }
