@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-04T15:36:44.082380Z",
+  "updated_at": "2026-12-04T16:34:28.202866Z",
   "stories": [
     {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "score": 44
+    },
+    {
+      "title": "Wax: A User-Friendly Syntax for WebAssembly",
+      "score": 44
+    },
+    {
       "title": "Got PQC?",
-      "score": 112
+      "score": 175
     },
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "score": 250
+      "title": "HN Jobs Trends",
+      "score": 14
     },
     {
-      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-      "score": 221
-    },
-    {
-      "title": "An OS with no threads: The Actor Model",
-      "score": 185
-    },
-    {
-      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
-      "score": 22
+      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+      "score": 25
     }
   ]
 }
