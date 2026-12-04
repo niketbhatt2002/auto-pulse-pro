@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-04T14:11:58.048393Z",
+  "updated_at": "2026-12-04T15:36:44.082380Z",
   "stories": [
     {
-      "title": "How I almost found the eMudhra d=4 Private Key",
-      "score": 210
+      "title": "Got PQC?",
+      "score": 112
     },
     {
-      "title": "Why Aren't We Working Less?",
-      "score": 102
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "score": 250
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "score": 221
     },
     {
       "title": "An OS with no threads: The Actor Model",
-      "score": 140
+      "score": 185
     },
     {
-      "title": "Keeping HTTPS Connections Safe in Chrome",
-      "score": 366
-    },
-    {
-      "title": "Got PQC?",
-      "score": 35
+      "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+      "score": 22
     }
   ]
 }
