@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T16:43:54.695975Z",
+  "updated_at": "2026-12-05T17:50:48.662655Z",
   "stories": [
     {
-      "title": "Attention Costs $100k",
-      "score": 749
-    },
-    {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "score": 215
+      "score": 308
     },
     {
-      "title": "Cryptography changes in OpenSSH (in OpenBSD -current)",
-      "score": 23
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "score": 75
     },
     {
-      "title": "California to require businesses to provide customers with human support",
-      "score": 429
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "score": 606
     },
     {
-      "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-      "score": 48
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "score": 64
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "score": 78
     }
   ]
 }
