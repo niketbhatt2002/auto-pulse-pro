@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T21:47:52.934993Z",
+  "updated_at": "2026-12-05T22:52:19.335352Z",
   "stories": [
     {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 640
+      "title": "RSS Still Works",
+      "score": 125
     },
     {
-      "title": "RSS Still Works",
-      "score": 20
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 734
+    },
+    {
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "score": 78
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "score": 64
     },
     {
       "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "score": 103
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "score": 243
-    },
-    {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "score": 478
+      "score": 124
     }
   ]
 }
