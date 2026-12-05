@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T04:10:37.390242Z",
+  "updated_at": "2026-12-05T15:02:55.910021Z",
   "stories": [
     {
+      "title": "Attention Costs $100k",
+      "score": 521
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "score": 75
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "score": 464
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "score": 286
+    },
+    {
       "title": "My OpenAI Dot made a discovery without me asking",
-      "score": 307
-    },
-    {
-      "title": "OpenAI: Smooth four-dimensional Poincar\u00e9 conjecture disproved [pdf]",
-      "score": 103
-    },
-    {
-      "title": "How to find and upgrade SSH and PGP keys using P\u2011256, ED25519, and Curve25519",
-      "score": 170
-    },
-    {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "score": 809
-    },
-    {
-      "title": "Tinybrowser: A browser running directly in the browser",
-      "score": 49
+      "score": 719
     }
   ]
 }
