@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T18:30:38.595236Z",
+  "updated_at": "2026-12-05T19:02:46.933609Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
-      "stars": 9312
+      "stars": 9369
     },
     {
       "name": "mxhm11cr/WSM",
-      "stars": 3632
+      "stars": 3638
     },
     {
       "name": "luka0x12/Lyra",
-      "stars": 1623
+      "stars": 1624
     },
     {
       "name": "paipiange/uncensored-nsfw-ai-zh",
       "stars": 1252
     },
     {
-      "name": "Wangdev0/ebti",
-      "stars": 1162
+      "name": "openai/mcpfs",
+      "stars": 1176
     }
   ]
 }

@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T18:30:37.932213Z",
+  "updated_at": "2026-12-05T19:02:46.138275Z",
   "stories": [
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 184
+      "score": 283
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "score": 349
+      "score": 385
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "score": 113
+      "score": 133
     },
     {
       "title": "Google Play Integrity locks out alternative operating systems",
-      "score": 634
+      "score": 648
     },
     {
       "title": "Why not rewrite ESLint in Rust?",
-      "score": 138
+      "score": 151
     }
   ]
 }
