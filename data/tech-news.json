@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T19:02:46.138275Z",
+  "updated_at": "2026-12-05T21:47:52.934993Z",
   "stories": [
     {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 283
+      "score": 640
     },
     {
-      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "score": 385
+      "title": "RSS Still Works",
+      "score": 20
+    },
+    {
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "score": 103
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "score": 133
+      "score": 243
     },
     {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "score": 648
-    },
-    {
-      "title": "Why not rewrite ESLint in Rust?",
-      "score": 151
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "score": 478
     }
   ]
 }
