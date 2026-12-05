@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T15:02:55.910021Z",
+  "updated_at": "2026-12-05T16:02:55.027190Z",
   "stories": [
     {
       "title": "Attention Costs $100k",
-      "score": 521
+      "score": 662
     },
     {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "score": 75
-    },
-    {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "score": 464
+      "score": 168
     },
     {
       "title": "California to require businesses to provide customers with human support",
-      "score": 286
+      "score": 371
     },
     {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "score": 719
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "score": 526
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "score": 49
     }
   ]
 }
