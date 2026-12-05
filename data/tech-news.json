@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T17:50:48.662655Z",
+  "updated_at": "2026-12-05T18:30:37.932213Z",
   "stories": [
     {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "score": 184
+    },
+    {
       "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-      "score": 308
+      "score": 349
     },
     {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "score": 75
+      "score": 113
     },
     {
       "title": "Google Play Integrity locks out alternative operating systems",
-      "score": 606
+      "score": 634
     },
     {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "score": 64
-    },
-    {
-      "title": "OpenEMR Electronic Health Record Platform Under Siege",
-      "score": 78
+      "title": "Why not rewrite ESLint in Rust?",
+      "score": 138
     }
   ]
 }
