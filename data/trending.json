@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-06T16:05:03.733412Z",
+  "updated_at": "2026-12-06T16:44:22.943666Z",
   "repos": [
     {
       "name": "wrong-nebula/forma",
-      "stars": 10864
+      "stars": 10899
     },
     {
       "name": "gamingwithhomie/larp",
-      "stars": 4490
+      "stars": 4617
     },
     {
       "name": "mxhm11cr/WSM",
-      "stars": 4192
+      "stars": 4212
     },
     {
       "name": "openai/mcpfs",
-      "stars": 2342
+      "stars": 2370
     },
     {
       "name": "luka0x12/Lyra",
-      "stars": 1695
+      "stars": 1701
     }
   ]
 }
