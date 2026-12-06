@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-06T16:44:22.343868Z",
+  "updated_at": "2026-12-06T17:43:56.442268Z",
   "stories": [
     {
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "score": 131
-    },
-    {
-      "title": "Local models are good enough now",
-      "score": 278
-    },
-    {
-      "title": "How Hot Are Mitochondria?",
-      "score": 178
+      "score": 332
     },
     {
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
-      "score": 10
+      "score": 94
+    },
+    {
+      "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+      "score": 75
     },
     {
       "title": "LLM UI Smells and How to Avoid Them",
-      "score": 228
+      "score": 300
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
+      "score": 197
     }
   ]
 }
