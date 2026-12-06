@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-05T22:52:19.335352Z",
+  "updated_at": "2026-12-06T01:31:21.693380Z",
   "stories": [
     {
-      "title": "RSS Still Works",
-      "score": 125
-    },
-    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 734
+      "score": 882
     },
     {
-      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-      "score": 78
+      "title": "The bitter lesson for agent memory",
+      "score": 70
     },
     {
       "title": "OpenBridge, a modern standard for industrial UIs",
-      "score": 64
+      "score": 181
     },
     {
-      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-      "score": 124
+      "title": "Your Attention Costs $100k",
+      "score": 1015
+    },
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "score": 12
     }
   ]
 }
