@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-06T01:31:21.693380Z",
+  "updated_at": "2026-12-06T03:46:11.260227Z",
   "stories": [
     {
+      "title": "Owls in Towels",
+      "score": 250
+    },
+    {
       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "score": 882
+      "score": 963
     },
     {
       "title": "The bitter lesson for agent memory",
-      "score": 70
-    },
-    {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "score": 181
-    },
-    {
-      "title": "Your Attention Costs $100k",
-      "score": 1015
+      "score": 159
     },
     {
       "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
-      "score": 12
+      "score": 72
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "score": 70
     }
   ]
 }
