@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-06T17:43:56.442268Z",
+  "updated_at": "2026-12-06T18:23:01.041602Z",
   "stories": [
     {
       "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
-      "score": 332
+      "score": 431
     },
     {
       "title": "Cracking the cryptogram in a Z\u00fcrich law firm's window",
-      "score": 94
+      "score": 147
+    },
+    {
+      "title": "How fast can *you* break an elliptic curve?",
+      "score": 34
     },
     {
       "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-      "score": 75
+      "score": 98
     },
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "score": 300
-    },
-    {
-      "title": "How Hot Are Mitochondria?",
-      "score": 197
+      "title": "I Randomly Started Caring About Coconut Water",
+      "score": 41
     }
   ]
 }
