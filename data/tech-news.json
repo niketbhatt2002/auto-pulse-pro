@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-07T04:07:06.309721Z",
+  "updated_at": "2026-12-07T18:11:07.304019Z",
   "stories": [
     {
-      "title": "Anonymous Lean proof of resolution of singularities",
-      "score": 163
+      "title": "Materia-UI: A Final Fantasy VII UI component library",
+      "score": 504
     },
     {
-      "title": "Pelican Ride \u2013 a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-      "score": 19
+      "title": "Little Snitch 7 is available",
+      "score": 103
     },
     {
-      "title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
-      "score": 30
+      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+      "score": 72
     },
     {
-      "title": "Making open-source models reliable research assistants for mathematicians",
-      "score": 822
+      "title": "GitHub needs collective moderation primitives",
+      "score": 55
     },
     {
-      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-      "score": 22
+      "title": "RCE Exploit in TeamViewer",
+      "score": 424
     }
   ]
 }
