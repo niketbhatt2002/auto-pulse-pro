@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-07T18:11:07.304019Z",
+  "updated_at": "2026-12-07T20:26:54.519309Z",
   "stories": [
     {
-      "title": "Materia-UI: A Final Fantasy VII UI component library",
-      "score": 504
+      "title": "Thank You HN: Six Years of Mathematics",
+      "score": 73
     },
     {
-      "title": "Little Snitch 7 is available",
-      "score": 103
+      "title": "They are vibecoding in the field",
+      "score": 211
     },
     {
-      "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-      "score": 72
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "score": 34
+    },
+    {
+      "title": "Disruption with GitHub Actions",
+      "score": 31
     },
     {
       "title": "GitHub needs collective moderation primitives",
-      "score": 55
-    },
-    {
-      "title": "RCE Exploit in TeamViewer",
-      "score": 424
+      "score": 137
     }
   ]
 }
