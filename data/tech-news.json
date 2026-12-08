@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T05:28:39.188810Z",
+  "updated_at": "2026-12-08T06:40:25.579684Z",
   "stories": [
     {
       "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "score": 135
+      "score": 189
     },
     {
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "score": 501
+      "score": 538
     },
     {
       "title": "Thank You HN: Six Years of Mathematics",
-      "score": 807
+      "score": 857
     },
     {
       "title": "Finding a zero-day RCE in Zoom's custom video codec",
-      "score": 88
+      "score": 130
     },
     {
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "score": 63
+      "score": 77
     }
   ]
 }
