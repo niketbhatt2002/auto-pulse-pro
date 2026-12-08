@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-07T23:27:14.160001Z",
+  "updated_at": "2026-12-08T00:17:47.038118Z",
   "repos": [
     {
       "name": "wrong-nebula/sculta",
-      "stars": 12668
+      "stars": 12697
     },
     {
       "name": "larpcity/larp",
-      "stars": 9189
+      "stars": 9271
     },
     {
       "name": "mxhm11cr/WSM",
-      "stars": 5045
-    },
-    {
-      "name": "openai/mcpfs",
-      "stars": 2969
+      "stars": 5061
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 2318
+      "stars": 2347
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "stars": 1814
     }
   ]
 }

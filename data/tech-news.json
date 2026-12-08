@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-07T23:27:13.144701Z",
+  "updated_at": "2026-12-08T00:17:46.224186Z",
   "stories": [
     {
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "score": 288
+      "score": 325
     },
     {
       "title": "Thank You HN: Six Years of Mathematics",
-      "score": 531
+      "score": 576
     },
     {
       "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-      "score": 94
+      "score": 115
     },
     {
       "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-      "score": 185
+      "score": 209
     },
     {
-      "title": "They are vibecoding in the field",
-      "score": 381
+      "title": "Beyond the Theorem Economy",
+      "score": 12
     }
   ]
 }
