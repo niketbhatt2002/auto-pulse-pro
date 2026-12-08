@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T17:32:14.318455Z",
+  "updated_at": "2026-12-08T19:15:19.764226Z",
   "stories": [
     {
       "title": "Nano Banana 3",
-      "score": 98
+      "score": 418
+    },
+    {
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "score": 317
     },
     {
       "title": "Security Update Regarding HashiCorp CI Systems",
-      "score": 639
+      "score": 688
     },
     {
-      "title": "Updates to R2 Pricing in 2027",
-      "score": 108
+      "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+      "score": 379
     },
     {
-      "title": "Australia Post hacked, data of 5M customers accessed",
-      "score": 89
-    },
-    {
-      "title": "Donald Knuth, Near the End",
-      "score": 268
+      "title": "State of AI 2026 by OpenRouter",
+      "score": 100
     }
   ]
 }
