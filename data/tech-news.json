@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T19:56:47.395270Z",
+  "updated_at": "2026-12-08T21:14:34.296360Z",
   "stories": [
     {
       "title": "Nano Banana 3",
-      "score": 502
+      "score": 625
     },
     {
-      "title": "Security Update Regarding HashiCorp CI Systems",
-      "score": 702
+      "title": "Vega",
+      "score": 114
+    },
+    {
+      "title": "After the Lead Detonation in Iowa",
+      "score": 16
     },
     {
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "score": 423
+      "score": 497
     },
     {
-      "title": "State of AI 2026 by OpenRouter",
-      "score": 134
-    },
-    {
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "score": 68
+      "title": "State of AI, 2026",
+      "score": 187
     }
   ]
 }
