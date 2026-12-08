@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T21:14:34.296360Z",
+  "updated_at": "2026-12-08T21:38:14.366516Z",
   "stories": [
     {
       "title": "Nano Banana 3",
-      "score": 625
-    },
-    {
-      "title": "Vega",
-      "score": 114
+      "score": 658
     },
     {
       "title": "After the Lead Detonation in Iowa",
-      "score": 16
+      "score": 66
+    },
+    {
+      "title": "Vega",
+      "score": 138
     },
     {
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "score": 497
+      "score": 513
     },
     {
       "title": "State of AI, 2026",
-      "score": 187
+      "score": 198
     }
   ]
 }
