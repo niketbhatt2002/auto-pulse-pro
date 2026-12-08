@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T03:24:31.327764Z",
+  "updated_at": "2026-12-08T05:28:39.188810Z",
   "stories": [
     {
+      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+      "score": 135
+    },
+    {
       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-      "score": 428
+      "score": 501
     },
     {
       "title": "Thank You HN: Six Years of Mathematics",
-      "score": 721
+      "score": 807
     },
     {
-      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-      "score": 50
+      "title": "Finding a zero-day RCE in Zoom's custom video codec",
+      "score": 88
     },
     {
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
-      "score": 30
-    },
-    {
-      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-      "score": 179
+      "score": 63
     }
   ]
 }
