@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T00:34:49.058506Z",
+  "updated_at": "2026-12-09T02:11:59.138520Z",
   "stories": [
     {
-      "title": "After the Lead Detonation in Iowa",
-      "score": 254
-    },
-    {
       "title": "Nano Banana 3",
-      "score": 797
+      "score": 858
     },
     {
       "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "score": 158
+      "score": 208
     },
     {
       "title": "Vega",
-      "score": 252
+      "score": 292
     },
     {
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "score": 621
+      "score": 671
+    },
+    {
+      "title": "State of AI, 2026",
+      "score": 317
     }
   ]
 }

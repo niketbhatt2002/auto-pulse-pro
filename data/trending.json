@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T00:34:49.764755Z",
+  "updated_at": "2026-12-09T02:12:00.253933Z",
   "repos": [
     {
       "name": "larpcity/larp",
-      "stars": 12019
+      "stars": 12187
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 3559
+      "stars": 3600
     },
     {
       "name": "MiniMax-AI/MFlashKV",
-      "stars": 2368
+      "stars": 2399
     },
     {
       "name": "xikhar/pixelcore",
-      "stars": 1943
+      "stars": 1979
     },
     {
       "name": "google-deepmind/formal-papers",
-      "stars": 1405
+      "stars": 1411
     }
   ]
 }
