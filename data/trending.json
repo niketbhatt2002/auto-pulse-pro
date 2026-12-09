@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-08T22:11:39.643904Z",
+  "updated_at": "2026-12-09T00:34:49.764755Z",
   "repos": [
     {
-      "name": "wrong-nebula/sculta",
-      "stars": 13877
-    },
-    {
       "name": "larpcity/larp",
-      "stars": 11826
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "stars": 5713
+      "stars": 12019
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 3534
+      "stars": 3559
     },
     {
       "name": "MiniMax-AI/MFlashKV",
-      "stars": 2335
+      "stars": 2368
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "stars": 1943
+    },
+    {
+      "name": "google-deepmind/formal-papers",
+      "stars": 1405
     }
   ]
 }
