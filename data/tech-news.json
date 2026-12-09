@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T02:11:59.138520Z",
+  "updated_at": "2026-12-09T04:35:34.923999Z",
   "stories": [
     {
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "score": 72
+    },
+    {
       "title": "Nano Banana 3",
-      "score": 858
+      "score": 922
+    },
+    {
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "score": 35
     },
     {
       "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
-      "score": 208
-    },
-    {
-      "title": "Vega",
-      "score": 292
+      "score": 263
     },
     {
       "title": "On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
-      "score": 671
-    },
-    {
-      "title": "State of AI, 2026",
-      "score": 317
+      "score": 746
     }
   ]
 }
