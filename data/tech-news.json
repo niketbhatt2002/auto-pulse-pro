@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T21:58:03.617683Z",
+  "updated_at": "2026-12-09T22:58:48.483922Z",
   "stories": [
     {
       "title": "The internet needs new locks. Don't let NSA pick them",
-      "score": 461
-    },
-    {
-      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
-      "score": 291
-    },
-    {
-      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-      "score": 424
+      "score": 560
     },
     {
       "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "score": 12
+      "score": 95
     },
     {
-      "title": "Proofs for Free",
-      "score": 117
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "score": 107
+    },
+    {
+      "title": "Last Boring Slide",
+      "score": 37
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "score": 338
     }
   ]
 }
