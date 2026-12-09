@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T04:35:35.814604Z",
+  "updated_at": "2026-12-09T07:34:13.032971Z",
   "repos": [
     {
       "name": "larpcity/larp",
-      "stars": 12421
+      "stars": 12700
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 3672
+      "stars": 3759
     },
     {
       "name": "MiniMax-AI/MFlashKV",
-      "stars": 2437
+      "stars": 2473
     },
     {
       "name": "xikhar/pixelcore",
-      "stars": 2024
+      "stars": 2082
     },
     {
-      "name": "sai2fast/zword",
-      "stars": 1421
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 1735
     }
   ]
 }
