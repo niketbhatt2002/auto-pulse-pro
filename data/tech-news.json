@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T07:34:12.061196Z",
+  "updated_at": "2026-12-09T19:50:34.309164Z",
   "stories": [
     {
-      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
-      "score": 219
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "score": 169
     },
     {
-      "title": "The Intel 8087 chip: logarithm algorithms",
-      "score": 22
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "score": 368
     },
     {
-      "title": "Our policy now prohibits using Claude to research ways to break cryptography",
-      "score": 29
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "score": 145
     },
     {
-      "title": "Nano Banana 3",
-      "score": 1000
+      "title": "Proofs for Free",
+      "score": 51
     },
     {
-      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-      "score": 38
+      "title": "SwiftCrossUI",
+      "score": 91
     }
   ]
 }
