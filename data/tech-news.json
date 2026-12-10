@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T01:15:23.911219Z",
+  "updated_at": "2026-12-10T04:57:02.758921Z",
   "stories": [
     {
-      "title": "The internet needs new locks. Don't let NSA pick them",
-      "score": 704
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "score": 81
     },
     {
-      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "score": 192
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "score": 875
+    },
+    {
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "score": 103
     },
     {
       "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "score": 37
+      "score": 120
     },
     {
-      "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "score": 321
-    },
-    {
-      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-      "score": 475
+      "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
+      "score": 296
     }
   ]
 }
