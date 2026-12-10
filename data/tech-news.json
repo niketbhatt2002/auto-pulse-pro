@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T21:49:28.486967Z",
+  "updated_at": "2026-12-10T23:42:40.304969Z",
   "stories": [
     {
-      "title": "Worst. Car Rental. Ever.",
-      "score": 302
-    },
-    {
-      "title": "GitLab Pushes a Prompt Injection to Every Instance",
-      "score": 192
+      "title": "GitLab pushes a prompt injection to every instance",
+      "score": 311
     },
     {
       "title": "Gemini Transcribe 1",
-      "score": 309
+      "score": 375
     },
     {
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "score": 281
+      "title": "Attention really is all you need",
+      "score": 228
     },
     {
-      "title": "Benjamin Netanyahu Ousted As Gadi Eisenkot Becomes Prime Minister Of Israel",
-      "score": 60
+      "title": "Bring back netbooks please",
+      "score": 87
+    },
+    {
+      "title": "Visualizing code helps a lot",
+      "score": 100
     }
   ]
 }
