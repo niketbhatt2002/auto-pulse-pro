@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-09T23:57:26.058724Z",
+  "updated_at": "2026-12-10T00:26:38.115182Z",
   "repos": [
     {
       "name": "larpcity/larp",
-      "stars": 14081
+      "stars": 14123
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 4662
+      "stars": 4682
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
-      "stars": 3573
+      "stars": 3611
     },
     {
       "name": "MiniMax-AI/MFlashKV",
-      "stars": 2649
+      "stars": 2650
     },
     {
       "name": "Covex-Code/covex-neuron",
-      "stars": 2390
+      "stars": 2391
     }
   ]
 }
