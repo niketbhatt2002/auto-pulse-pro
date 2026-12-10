@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T00:26:37.513592Z",
+  "updated_at": "2026-12-10T01:15:23.911219Z",
   "stories": [
     {
       "title": "The internet needs new locks. Don't let NSA pick them",
-      "score": 656
+      "score": 704
     },
     {
       "title": "Olo \u2013 A whole desktop for Linux, in the spirit of BeOS",
-      "score": 154
+      "score": 192
+    },
+    {
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "score": 37
     },
     {
       "title": "After Oakland installed classroom air purifiers, kids missed less school",
-      "score": 269
+      "score": 321
     },
     {
       "title": "Theta \u2013 A foundation model trained on neural network weights directly",
-      "score": 466
-    },
-    {
-      "title": ".NET Framework flaw lets unauthenticated attackers run code",
-      "score": 49
+      "score": 475
     }
   ]
 }
