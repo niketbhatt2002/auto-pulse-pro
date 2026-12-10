@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T08:44:10.538777Z",
+  "updated_at": "2026-12-10T11:10:31.908128Z",
   "repos": [
     {
       "name": "larpcity/larp",
-      "stars": 14809
+      "stars": 15002
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 5358
+      "stars": 5523
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
-      "stars": 4007
+      "stars": 4061
     },
     {
       "name": "tiann/iDroid",
-      "stars": 2799
+      "stars": 3262
     },
     {
       "name": "MiniMax-AI/MFlashKV",
-      "stars": 2752
+      "stars": 2773
     }
   ]
 }
