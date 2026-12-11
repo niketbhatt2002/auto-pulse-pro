@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T08:15:05.209642Z",
+  "updated_at": "2026-12-11T10:00:03.974364Z",
   "stories": [
     {
       "title": "Is your son an open source AI hacker?",
-      "score": 293
+      "score": 425
     },
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "score": 57
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "score": 65
     },
     {
       "title": "GitLab pushes a prompt injection to every instance",
-      "score": 587
+      "score": 626
     },
     {
-      "title": "Pretraining data can play a large role in misalignment",
-      "score": 151
+      "title": "How to Make Real Pixel Art Games with AI",
+      "score": 122
     },
     {
-      "title": "Evangelion UI",
-      "score": 637
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "score": 204
     }
   ]
 }
