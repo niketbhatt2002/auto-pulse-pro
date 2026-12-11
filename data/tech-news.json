@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-10T23:42:40.304969Z",
+  "updated_at": "2026-12-11T00:56:38.255514Z",
   "stories": [
     {
       "title": "GitLab pushes a prompt injection to every instance",
-      "score": 311
+      "score": 366
     },
     {
-      "title": "Gemini Transcribe 1",
-      "score": 375
-    },
-    {
-      "title": "Attention really is all you need",
-      "score": 228
+      "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+      "score": 85
     },
     {
       "title": "Bring back netbooks please",
-      "score": 87
+      "score": 149
     },
     {
-      "title": "Visualizing code helps a lot",
-      "score": 100
+      "title": "Gemini Transcribe 1",
+      "score": 406
+    },
+    {
+      "title": "Attention really is all you need",
+      "score": 301
     }
   ]
 }
