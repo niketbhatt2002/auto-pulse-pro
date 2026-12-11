@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T11:57:56.032945Z",
+  "updated_at": "2026-12-11T22:44:48.260104Z",
   "stories": [
     {
-      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-      "score": 81
+      "title": "GPT-6.3 Astra",
+      "score": 849
     },
     {
-      "title": "Is your son an open source AI hacker?",
-      "score": 543
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "score": 374
     },
     {
-      "title": "DeepSeek weighs $250B IPO, filing by February",
-      "score": 142
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "score": 50
     },
     {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "score": 65
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+      "score": 49
     },
     {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "score": 668
+      "title": "Jank is being renamed to ClojureNative",
+      "score": 208
     }
   ]
 }
