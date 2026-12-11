@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T02:26:35.706405Z",
+  "updated_at": "2026-12-11T02:57:14.765713Z",
   "repos": [
     {
       "name": "larpcity/larp",
-      "stars": 15644
+      "stars": 15658
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 5849
+      "stars": 5862
     },
     {
       "name": "tiann/iDroid",
-      "stars": 5085
+      "stars": 5163
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
-      "stars": 4210
+      "stars": 4221
     },
     {
       "name": "51bodila/quant-trading-math",
-      "stars": 3046
+      "stars": 3052
     }
   ]
 }
