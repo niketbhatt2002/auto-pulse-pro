@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T10:00:03.974364Z",
+  "updated_at": "2026-12-11T11:57:56.032945Z",
   "stories": [
     {
+      "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
+      "score": 81
+    },
+    {
       "title": "Is your son an open source AI hacker?",
-      "score": 425
+      "score": 543
     },
     {
       "title": "DeepSeek weighs $250B IPO, filing by February",
+      "score": 142
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
       "score": 65
     },
     {
       "title": "GitLab pushes a prompt injection to every instance",
-      "score": 626
-    },
-    {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "score": 122
-    },
-    {
-      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-      "score": 204
+      "score": 668
     }
   ]
 }
