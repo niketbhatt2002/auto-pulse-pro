@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T00:56:38.255514Z",
+  "updated_at": "2026-12-11T02:26:34.808048Z",
   "stories": [
     {
       "title": "GitLab pushes a prompt injection to every instance",
-      "score": 366
+      "score": 416
     },
     {
       "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
-      "score": 85
+      "score": 130
     },
     {
       "title": "Bring back netbooks please",
-      "score": 149
+      "score": 196
     },
     {
-      "title": "Gemini Transcribe 1",
-      "score": 406
+      "title": "Artex: AI autonomous penetration testing system",
+      "score": 35
     },
     {
       "title": "Attention really is all you need",
-      "score": 301
+      "score": 351
     }
   ]
 }
