@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T02:57:13.988069Z",
+  "updated_at": "2026-12-11T04:06:30.187370Z",
   "stories": [
     {
-      "title": "GitLab pushes a prompt injection to every instance",
-      "score": 437
+      "title": "Pretraining Data Can Play a Large Role in Misalignment",
+      "score": 72
     },
     {
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "score": 23
+      "title": "GitLab pushes a prompt injection to every instance",
+      "score": 478
     },
     {
       "title": "Bring back netbooks please",
-      "score": 207
-    },
-    {
-      "title": "Attention really is all you need",
-      "score": 370
+      "score": 245
     },
     {
       "title": "Evangelion UI",
-      "score": 333
+      "score": 402
+    },
+    {
+      "title": "Attention really is all you need",
+      "score": 412
     }
   ]
 }
