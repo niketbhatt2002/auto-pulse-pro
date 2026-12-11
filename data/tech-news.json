@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T04:06:30.187370Z",
+  "updated_at": "2026-12-11T07:00:40.240160Z",
   "stories": [
     {
-      "title": "Pretraining Data Can Play a Large Role in Misalignment",
-      "score": 72
+      "title": "Is your son an open source AI hacker?",
+      "score": 178
     },
     {
       "title": "GitLab pushes a prompt injection to every instance",
-      "score": 478
+      "score": 560
+    },
+    {
+      "title": "Pretraining data can play a large role in misalignment",
+      "score": 129
     },
     {
       "title": "Bring back netbooks please",
-      "score": 245
+      "score": 330
     },
     {
       "title": "Evangelion UI",
-      "score": 402
-    },
-    {
-      "title": "Attention really is all you need",
-      "score": 412
+      "score": 562
     }
   ]
 }
