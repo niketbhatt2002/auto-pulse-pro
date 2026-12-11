@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T07:00:40.240160Z",
+  "updated_at": "2026-12-11T08:15:05.209642Z",
   "stories": [
     {
       "title": "Is your son an open source AI hacker?",
-      "score": 178
+      "score": 293
+    },
+    {
+      "title": "How to Make Real Pixel Art Games with AI",
+      "score": 57
     },
     {
       "title": "GitLab pushes a prompt injection to every instance",
-      "score": 560
+      "score": 587
     },
     {
       "title": "Pretraining data can play a large role in misalignment",
-      "score": 129
-    },
-    {
-      "title": "Bring back netbooks please",
-      "score": 330
+      "score": 151
     },
     {
       "title": "Evangelion UI",
-      "score": 562
+      "score": 637
     }
   ]
 }
