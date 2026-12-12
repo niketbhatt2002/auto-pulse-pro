@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T12:14:42.753764Z",
+  "updated_at": "2026-12-12T21:25:42.927078Z",
   "stories": [
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "score": 190
+      "title": "The abc conjecture [pdf]",
+      "score": 359
     },
     {
-      "title": "GPT-6.3 Astra",
-      "score": 1511
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "score": 184
     },
     {
-      "title": "Notes on the TRACE Act",
-      "score": 151
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "score": 178
     },
     {
-      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
-      "score": 17
+      "title": "Is your son giving his computer an allowance?",
+      "score": 28
     },
     {
-      "title": "Show HN: Building a Peer to Peer \"Internet\"",
-      "score": 11
+      "title": "A Brain Tumor Patient's Journey",
+      "score": 19
     }
   ]
 }
