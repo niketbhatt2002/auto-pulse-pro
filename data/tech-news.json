@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T10:26:24.631984Z",
+  "updated_at": "2026-12-12T12:14:42.753764Z",
   "stories": [
     {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "score": 190
+    },
+    {
       "title": "GPT-6.3 Astra",
-      "score": 1451
+      "score": 1511
     },
     {
       "title": "Notes on the TRACE Act",
-      "score": 122
+      "score": 151
     },
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "score": 104
+      "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+      "score": 17
     },
     {
-      "title": "Cosmopolitan v5.0",
-      "score": 292
-    },
-    {
-      "title": "Show HN: I built a retro game console for my kids",
-      "score": 257
+      "title": "Show HN: Building a Peer to Peer \"Internet\"",
+      "score": 11
     }
   ]
 }

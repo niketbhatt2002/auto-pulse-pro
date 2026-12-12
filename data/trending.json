@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T10:26:25.343141Z",
+  "updated_at": "2026-12-12T12:14:43.264256Z",
   "repos": [
     {
       "name": "tiann/iDroid",
-      "stars": 8991
+      "stars": 9191
     },
     {
       "name": "HKUDS/Game-Anything",
-      "stars": 6336
+      "stars": 6366
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 5396
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "stars": 4387
+      "stars": 5455
     },
     {
       "name": "skuza-oss/vodka",
-      "stars": 4264
+      "stars": 4443
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "stars": 4395
     }
   ]
 }
