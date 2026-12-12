@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T01:01:28.785414Z",
+  "updated_at": "2026-12-12T02:18:09.412366Z",
   "stories": [
     {
       "title": "GPT-6.3 Astra",
-      "score": 1066
-    },
-    {
-      "title": "Portable Markdown \u2013 A PDF Alternative",
-      "score": 174
+      "score": 1135
     },
     {
       "title": "Cosmopolitan v5.0",
-      "score": 74
+      "score": 116
+    },
+    {
+      "title": "Portable Markdown \u2013 A PDF Alternative",
+      "score": 211
     },
     {
       "title": "Show HN: I built a retro game console for my kids",
-      "score": 70
+      "score": 95
     },
     {
-      "title": "PostHog got attacked and what we're doing about it",
-      "score": 72
+      "title": "Detecting unreported random number generation in scientific papers",
+      "score": 126
     }
   ]
 }
