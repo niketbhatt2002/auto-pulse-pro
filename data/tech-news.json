@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T06:58:31.146431Z",
+  "updated_at": "2026-12-12T08:28:50.818720Z",
   "stories": [
     {
+      "title": "Humans Have Rights. Machines Do Not",
+      "score": 52
+    },
+    {
       "title": "GPT-6.3 Astra",
-      "score": 1331
+      "score": 1390
     },
     {
       "title": "Notes on the TRACE Act",
-      "score": 26
+      "score": 78
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "score": 49
     },
     {
       "title": "Cosmopolitan v5.0",
-      "score": 239
-    },
-    {
-      "title": "Portable Markdown \u2013 A PDF Alternative",
-      "score": 328
-    },
-    {
-      "title": "Show HN: I built a retro game console for my kids",
-      "score": 204
+      "score": 260
     }
   ]
 }
