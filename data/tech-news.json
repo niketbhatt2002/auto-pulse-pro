@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T00:04:25.236528Z",
+  "updated_at": "2026-12-12T01:01:28.785414Z",
   "stories": [
     {
       "title": "GPT-6.3 Astra",
-      "score": 988
+      "score": 1066
     },
     {
       "title": "Portable Markdown \u2013 A PDF Alternative",
-      "score": 121
+      "score": 174
     },
     {
       "title": "Cosmopolitan v5.0",
-      "score": 41
+      "score": 74
     },
     {
       "title": "Show HN: I built a retro game console for my kids",
-      "score": 46
+      "score": 70
     },
     {
-      "title": "Jank is being renamed to ClojureNative",
-      "score": 252
+      "title": "PostHog got attacked and what we're doing about it",
+      "score": 72
     }
   ]
 }
