@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-11T22:44:48.260104Z",
+  "updated_at": "2026-12-12T00:04:25.236528Z",
   "stories": [
     {
       "title": "GPT-6.3 Astra",
-      "score": 849
-    },
-    {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "score": 374
+      "score": 988
     },
     {
       "title": "Portable Markdown \u2013 A PDF Alternative",
-      "score": 50
+      "score": 121
     },
     {
-      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
-      "score": 49
+      "title": "Cosmopolitan v5.0",
+      "score": 41
+    },
+    {
+      "title": "Show HN: I built a retro game console for my kids",
+      "score": 46
     },
     {
       "title": "Jank is being renamed to ClojureNative",
-      "score": 208
+      "score": 252
     }
   ]
 }
