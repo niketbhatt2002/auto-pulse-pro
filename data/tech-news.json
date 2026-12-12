@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T03:56:06.900971Z",
+  "updated_at": "2026-12-12T06:58:31.146431Z",
   "stories": [
     {
       "title": "GPT-6.3 Astra",
-      "score": 1208
+      "score": 1331
+    },
+    {
+      "title": "Notes on the TRACE Act",
+      "score": 26
     },
     {
       "title": "Cosmopolitan v5.0",
-      "score": 161
+      "score": 239
     },
     {
       "title": "Portable Markdown \u2013 A PDF Alternative",
-      "score": 259
+      "score": 328
     },
     {
       "title": "Show HN: I built a retro game console for my kids",
-      "score": 141
-    },
-    {
-      "title": "Detecting unreported random number generation in scientific papers",
-      "score": 171
+      "score": 204
     }
   ]
 }
