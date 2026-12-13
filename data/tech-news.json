@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T05:32:03.510387Z",
+  "updated_at": "2026-12-13T06:39:15.255348Z",
   "stories": [
     {
       "title": "I found re-used images in Alzheimer's papers",
-      "score": 432
+      "score": 457
     },
     {
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 278
+      "score": 302
     },
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "score": 17
+      "title": "Memory safe C and C++, checked at compile time",
+      "score": 26
     },
     {
       "title": "The abc conjecture [pdf]",
-      "score": 521
+      "score": 535
     },
     {
-      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
-      "score": 52
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "score": 34
     }
   ]
 }
