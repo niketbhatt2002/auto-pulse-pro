@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T02:32:25.595696Z",
+  "updated_at": "2026-12-13T05:32:03.510387Z",
   "stories": [
     {
       "title": "I found re-used images in Alzheimer's papers",
-      "score": 324
+      "score": 432
     },
     {
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 171
+      "score": 278
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "score": 17
     },
     {
       "title": "The abc conjecture [pdf]",
-      "score": 491
+      "score": 521
     },
     {
-      "title": "Installing PWA just became way easier",
-      "score": 61
-    },
-    {
-      "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "score": 93
+      "title": "S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors",
+      "score": 52
     }
   ]
 }
