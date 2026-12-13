@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-13T01:00:20.561787Z",
+  "updated_at": "2026-12-13T01:39:43.804086Z",
   "repos": [
     {
       "name": "tiann/iDroid",
-      "stars": 10089
+      "stars": 10126
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 5795
+      "stars": 5810
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
-      "stars": 4439
+      "stars": 4441
     },
     {
       "name": "51bodila/quant-trading-math",
@@ -19,7 +19,7 @@
     },
     {
       "name": "QwenLM/Qwen-SVG",
-      "stars": 2935
+      "stars": 2942
     }
   ]
 }

@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T01:00:19.664146Z",
+  "updated_at": "2026-12-13T01:39:43.198085Z",
   "stories": [
     {
       "title": "I found re-used images in Alzheimer's papers",
-      "score": 256
+      "score": 288
     },
     {
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 103
+      "score": 135
     },
     {
       "title": "The abc conjecture [pdf]",
-      "score": 470
+      "score": 480
+    },
+    {
+      "title": "Installing PWA just became way easier",
+      "score": 36
     },
     {
       "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "score": 76
-    },
-    {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "score": 263
+      "score": 84
     }
   ]
 }
