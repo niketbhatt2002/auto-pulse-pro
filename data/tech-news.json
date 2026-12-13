@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T20:45:53.321781Z",
+  "updated_at": "2026-12-13T22:30:22.827134Z",
   "stories": [
     {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "score": 142
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "score": 209
     },
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "score": 56
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "score": 246
     },
     {
       "title": "Ask HN: What are you working on? (December 2026)",
-      "score": 35
-    },
-    {
-      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
-      "score": 105
+      "score": 89
     },
     {
       "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "score": 80
+      "score": 256
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "score": 42
     }
   ]
 }
