@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-12T23:35:04.849802Z",
+  "updated_at": "2026-12-13T01:00:19.664146Z",
   "stories": [
     {
       "title": "I found re-used images in Alzheimer's papers",
-      "score": 170
+      "score": 256
+    },
+    {
+      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+      "score": 103
     },
     {
       "title": "The abc conjecture [pdf]",
-      "score": 442
+      "score": 470
     },
     {
       "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "score": 53
+      "score": 76
     },
     {
       "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "score": 238
-    },
-    {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "score": 246
+      "score": 263
     }
   ]
 }
