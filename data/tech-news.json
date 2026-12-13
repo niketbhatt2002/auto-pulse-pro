@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T09:56:16.518213Z",
+  "updated_at": "2026-12-13T20:45:53.321781Z",
   "stories": [
     {
-      "title": "Memory safe C and C++, checked at compile time",
-      "score": 135
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "score": 142
     },
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "score": 527
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "score": 56
     },
     {
-      "title": "Ask HN: What are you optimistic about?",
-      "score": 93
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "score": 35
     },
     {
-      "title": "The extended Riemann hypothesis",
-      "score": 371
+      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "score": 105
     },
     {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "score": 92
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "score": 80
     }
   ]
 }

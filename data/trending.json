@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T09:56:17.190158Z",
+  "updated_at": "2026-12-13T20:45:53.857990Z",
   "repos": [
     {
       "name": "tiann/iDroid",
-      "stars": 10731
+      "stars": 11393
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 5989
+      "stars": 6173
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
-      "stars": 4482
+      "stars": 4508
     },
     {
       "name": "51bodila/quant-trading-math",
-      "stars": 3696
+      "stars": 3767
     },
     {
-      "name": "Misakago/langcore-live2d-studio",
-      "stars": 3010
+      "name": "anshpay/simbox",
+      "stars": 3110
     }
   ]
 }
