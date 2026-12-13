@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T08:23:43.771783Z",
+  "updated_at": "2026-12-13T09:56:16.518213Z",
   "stories": [
     {
       "title": "Memory safe C and C++, checked at compile time",
-      "score": 92
+      "score": 135
     },
     {
       "title": "I found re-used images in Alzheimer's papers",
-      "score": 490
+      "score": 527
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "score": 93
     },
     {
       "title": "The extended Riemann hypothesis",
-      "score": 344
+      "score": 371
     },
     {
       "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "score": 67
-    },
-    {
-      "title": "The abc conjecture [pdf]",
-      "score": 546
+      "score": 92
     }
   ]
 }
