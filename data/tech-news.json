@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T01:39:43.198085Z",
+  "updated_at": "2026-12-13T02:32:25.595696Z",
   "stories": [
     {
       "title": "I found re-used images in Alzheimer's papers",
-      "score": 288
+      "score": 324
     },
     {
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 135
+      "score": 171
     },
     {
       "title": "The abc conjecture [pdf]",
-      "score": 480
+      "score": 491
     },
     {
       "title": "Installing PWA just became way easier",
-      "score": 36
+      "score": 61
     },
     {
       "title": "Zinc: An OCaml Bytecode CPU on FPGA",
-      "score": 84
+      "score": 93
     }
   ]
 }
