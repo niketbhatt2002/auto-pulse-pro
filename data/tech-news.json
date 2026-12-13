@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T22:30:22.827134Z",
+  "updated_at": "2026-12-13T23:22:56.228755Z",
   "stories": [
     {
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "score": 209
-    },
-    {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "score": 246
+      "score": 257
     },
     {
       "title": "Ask HN: What are you working on? (December 2026)",
-      "score": 89
-    },
-    {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "score": 256
+      "score": 105
     },
     {
       "title": "Native macOS on OnePlus Pad 2 Pro",
-      "score": 42
+      "score": 61
+    },
+    {
+      "title": "The S\u00d8PHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "score": 176
+    },
+    {
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "score": 48
     }
   ]
 }
