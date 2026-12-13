@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-13T06:39:15.255348Z",
+  "updated_at": "2026-12-13T08:23:43.771783Z",
   "stories": [
     {
-      "title": "I found re-used images in Alzheimer's papers",
-      "score": 457
-    },
-    {
-      "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "score": 302
-    },
-    {
       "title": "Memory safe C and C++, checked at compile time",
-      "score": 26
+      "score": 92
     },
     {
-      "title": "The abc conjecture [pdf]",
-      "score": 535
+      "title": "I found re-used images in Alzheimer's papers",
+      "score": 490
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "score": 344
     },
     {
       "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "score": 34
+      "score": 67
+    },
+    {
+      "title": "The abc conjecture [pdf]",
+      "score": 546
     }
   ]
 }
