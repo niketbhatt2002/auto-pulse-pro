@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-14T08:55:00.409325Z",
+  "updated_at": "2026-12-14T10:35:48.658445Z",
   "stories": [
     {
       "title": "I\u2019m leaving Canonical and planning to support open source software in Namibia",
-      "score": 371
+      "score": 431
     },
     {
       "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "score": 516
+      "score": 562
+    },
+    {
+      "title": "An Update from Woolworths Group",
+      "score": 36
     },
     {
       "title": "Cryptography for normies \u2013 A brief primer on keys, tactics, and threats",
-      "score": 19
+      "score": 42
     },
     {
       "title": "Ask HN: What are you working on? (December 2026)",
-      "score": 265
-    },
-    {
-      "title": "An Interactive HDD Simulator",
-      "score": 39
+      "score": 287
     }
   ]
 }
