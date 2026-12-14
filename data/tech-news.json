@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-14T00:40:30.997031Z",
+  "updated_at": "2026-12-14T01:27:26.167749Z",
   "stories": [
     {
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "score": 312
+      "title": "Why I Am Leaving Canonical",
+      "score": 105
     },
     {
-      "title": "Why I Am Leaving Canonical",
-      "score": 38
+      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+      "score": 355
+    },
+    {
+      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+      "score": 28
     },
     {
       "title": "Ask HN: What are you working on? (December 2026)",
-      "score": 133
+      "score": 152
     },
     {
       "title": "Ancient DNA shows no sign of modern dog breeds until the Middle Ages",
-      "score": 64
-    },
-    {
-      "title": "Native macOS on OnePlus Pad 2 Pro",
-      "score": 84
+      "score": 85
     }
   ]
 }
