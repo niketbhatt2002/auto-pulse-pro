@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-14T04:53:25.258925Z",
+  "updated_at": "2026-12-14T06:48:50.112740Z",
   "repos": [
     {
       "name": "tiann/iDroid",
-      "stars": 11832
+      "stars": 11967
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 6349
+      "stars": 6378
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
-      "stars": 4528
+      "stars": 4534
     },
     {
       "name": "51bodila/quant-trading-math",
-      "stars": 3807
+      "stars": 3823
     },
     {
       "name": "anshpay/simbox",
-      "stars": 3169
+      "stars": 3198
     }
   ]
 }
