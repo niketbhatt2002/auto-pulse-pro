@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T11:14:48.222468Z",
+  "updated_at": "2026-12-15T13:03:41.741440Z",
   "stories": [
     {
+      "title": "Principles of Loop Engineering",
+      "score": 83
+    },
+    {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 655
+      "score": 709
     },
     {
       "title": "Skydive",
-      "score": 1447
+      "score": 1503
     },
     {
       "title": "DeepSeek-v4.1-Flash-1214",
-      "score": 2189
+      "score": 2234
     },
     {
-      "title": "How to get P-384 certificates from Let's Encrypt",
-      "score": 160
-    },
-    {
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "score": 71
+      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
+      "score": 10
     }
   ]
 }
