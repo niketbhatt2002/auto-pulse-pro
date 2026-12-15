@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T14:55:20.161807Z",
+  "updated_at": "2026-12-15T16:36:00.845102Z",
   "stories": [
     {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "score": 183
+    },
+    {
       "title": "Principles of Loop Engineering",
-      "score": 222
+      "score": 335
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "score": 36
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "score": 71
     },
     {
       "title": "Polish Diacritics: How To?",
-      "score": 38
-    },
-    {
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 766
-    },
-    {
-      "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "score": 66
-    },
-    {
-      "title": "Skydive",
-      "score": 1550
+      "score": 91
     }
   ]
 }

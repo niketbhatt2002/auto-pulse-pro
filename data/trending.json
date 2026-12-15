@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T14:55:21.228708Z",
+  "updated_at": "2026-12-15T16:36:01.434550Z",
   "repos": [
     {
       "name": "tiann/iDroid",
-      "stars": 13701
+      "stars": 13764
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 6902
+      "stars": 6934
     },
     {
       "name": "51bodila/quant-trading-math",
-      "stars": 3958
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "stars": 3409
+      "stars": 3963
     },
     {
       "name": "walidboulanouar/freefall",
-      "stars": 3069
+      "stars": 3850
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "stars": 3418
     }
   ]
 }
