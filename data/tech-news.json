@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T13:03:41.741440Z",
+  "updated_at": "2026-12-15T14:55:20.161807Z",
   "stories": [
     {
       "title": "Principles of Loop Engineering",
-      "score": 83
+      "score": 222
+    },
+    {
+      "title": "Polish Diacritics: How To?",
+      "score": 38
     },
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 709
-    },
-    {
-      "title": "Skydive",
-      "score": 1503
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "score": 2234
+      "score": 766
     },
     {
       "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-      "score": 10
+      "score": 66
+    },
+    {
+      "title": "Skydive",
+      "score": 1550
     }
   ]
 }
