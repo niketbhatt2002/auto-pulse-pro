@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T06:23:06.735807Z",
+  "updated_at": "2026-12-15T07:11:08.039351Z",
   "repos": [
     {
       "name": "tiann/iDroid",
-      "stars": 13294
+      "stars": 13342
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 6729
+      "stars": 6750
     },
     {
       "name": "51bodila/quant-trading-math",
-      "stars": 3909
+      "stars": 3914
     },
     {
       "name": "Misakago/langcore-live2d-studio",
-      "stars": 3346
+      "stars": 3357
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
-      "stars": 2883
+      "stars": 2888
     }
   ]
 }

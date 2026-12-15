@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T06:23:05.924517Z",
+  "updated_at": "2026-12-15T07:11:07.435489Z",
   "stories": [
     {
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "score": 421
+      "score": 462
     },
     {
       "title": "Skydive",
-      "score": 1285
+      "score": 1313
     },
     {
       "title": "DeepSeek-v4.1-Flash-1214",
-      "score": 2037
+      "score": 2068
     },
     {
       "title": "How to get P-384 certificates from Let's Encrypt",
-      "score": 77
+      "score": 94
     },
     {
       "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "score": 16
+      "score": 30
     }
   ]
 }
