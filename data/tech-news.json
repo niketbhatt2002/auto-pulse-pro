@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T04:55:41.669472Z",
+  "updated_at": "2026-12-16T06:55:35.458394Z",
   "stories": [
     {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 360
+      "score": 499
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 1929
-    },
-    {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "score": 54
+      "score": 2032
     },
     {
       "title": "OpenPilot 1.0",
-      "score": 692
+      "score": 759
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "score": 125
     },
     {
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "score": 352
+      "score": 363
     }
   ]
 }
