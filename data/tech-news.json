@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T10:07:54.880288Z",
+  "updated_at": "2026-12-16T16:36:57.637328Z",
   "stories": [
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 680
+      "title": "Gemini Titanium",
+      "score": 114
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 2189
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "score": 148
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "score": 224
+      "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
+      "score": 95
     },
     {
-      "title": "OpenPilot 1.0",
-      "score": 871
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "score": 117
     },
     {
-      "title": "Myths of Maths: The Golden Ratio",
-      "score": 19
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "score": 169
     }
   ]
 }
