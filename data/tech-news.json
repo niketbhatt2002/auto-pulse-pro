@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T19:43:24.564320Z",
+  "updated_at": "2026-12-16T20:07:53.457351Z",
   "stories": [
     {
       "title": "The End of Anna's Archive",
-      "score": 302
+      "score": 579
     },
     {
       "title": "Gemini Titanium",
-      "score": 489
+      "score": 517
     },
     {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "score": 307
+      "title": "Missouri governor declares state of emergency over escalating cyber threats",
+      "score": 46
     },
     {
-      "title": "Toronto approves one-year data centre moratorium",
-      "score": 51
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "score": 49
     },
     {
-      "title": "AI undermines decades of research on effective problem solving",
-      "score": 162
+      "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
+      "score": 29
     }
   ]
 }
