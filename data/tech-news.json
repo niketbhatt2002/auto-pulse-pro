@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T01:49:14.679770Z",
+  "updated_at": "2026-12-16T02:45:05.671059Z",
   "stories": [
     {
-      "title": "An Open Letter and Public Petition to the United States Congress",
-      "score": 203
-    },
-    {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 121
+      "score": 194
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 1791
+      "score": 1820
     },
     {
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "score": 334
+      "score": 337
     },
     {
       "title": "OpenPilot 1.0",
-      "score": 590
+      "score": 621
+    },
+    {
+      "title": "Gemini Decision 2",
+      "score": 216
     }
   ]
 }
