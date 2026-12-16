@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T18:34:53.703210Z",
+  "updated_at": "2026-12-16T19:22:10.985036Z",
   "stories": [
     {
       "title": "Gemini Titanium",
-      "score": 389
-    },
-    {
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "score": 255
+      "score": 466
     },
     {
       "title": "Allstate has been attacked almost continuously by AI tools",
-      "score": 204
+      "score": 277
     },
     {
-      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "score": 221
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "score": 294
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
-      "score": 86
+      "score": 144
+    },
+    {
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "score": 260
     }
   ]
 }
