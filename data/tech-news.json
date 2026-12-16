@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T20:07:53.457351Z",
+  "updated_at": "2026-12-16T22:06:09.837206Z",
   "stories": [
     {
-      "title": "The End of Anna's Archive",
-      "score": 579
+      "title": "The end of Anna's Archive",
+      "score": 1512
     },
     {
-      "title": "Gemini Titanium",
-      "score": 517
+      "title": "Own Your Phone Initiative",
+      "score": 312
     },
     {
-      "title": "Missouri governor declares state of emergency over escalating cyber threats",
-      "score": 46
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "score": 131
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "score": 196
     },
     {
       "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "score": 49
-    },
-    {
-      "title": "Further theorems beyond the 41 dropped by Alp\u00f6ge\u2013Anon\u2013Claude",
-      "score": 29
+      "score": 153
     }
   ]
 }
