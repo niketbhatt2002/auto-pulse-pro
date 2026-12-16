@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T16:36:57.637328Z",
+  "updated_at": "2026-12-16T17:44:38.347892Z",
   "stories": [
     {
       "title": "Gemini Titanium",
-      "score": 114
+      "score": 279
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "score": 131
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
-      "score": 148
+      "score": 213
     },
     {
-      "title": "Opensky \u2013 The best open-source alternative to OpenAI Skydive",
-      "score": 95
+      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
+      "score": 158
     },
     {
-      "title": "Decoupling the Unix Dynamic Linker from the C Library",
-      "score": 117
-    },
-    {
-      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
-      "score": 169
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "score": 228
     }
   ]
 }
