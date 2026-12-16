@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T16:36:01.434550Z",
+  "updated_at": "2026-12-16T01:49:15.276384Z",
   "repos": [
     {
-      "name": "tiann/iDroid",
-      "stars": 13764
+      "name": "walidboulanouar/freefall",
+      "stars": 7230
     },
     {
       "name": "51bodila/all-uncensored-ai",
-      "stars": 6934
+      "stars": 7010
     },
     {
-      "name": "51bodila/quant-trading-math",
-      "stars": 3963
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "stars": 2974
     },
     {
-      "name": "walidboulanouar/freefall",
-      "stars": 3850
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "stars": 2719
     },
     {
-      "name": "Misakago/langcore-live2d-studio",
-      "stars": 3418
+      "name": "anomalyco/blood",
+      "stars": 2090
     }
   ]
 }

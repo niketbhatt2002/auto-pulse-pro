@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-15T16:36:00.845102Z",
+  "updated_at": "2026-12-16T01:49:14.679770Z",
   "stories": [
     {
+      "title": "An Open Letter and Public Petition to the United States Congress",
+      "score": 203
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "score": 121
+    },
+    {
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 183
+      "score": 1791
     },
     {
-      "title": "Principles of Loop Engineering",
-      "score": 335
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "score": 334
     },
     {
-      "title": "Perplexity: The Browser in the Agent API",
-      "score": 36
-    },
-    {
-      "title": "Ask HN: How do I stop getting dumber",
-      "score": 71
-    },
-    {
-      "title": "Polish Diacritics: How To?",
-      "score": 91
+      "title": "OpenPilot 1.0",
+      "score": 590
     }
   ]
 }
