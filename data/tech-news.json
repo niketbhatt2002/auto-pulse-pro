@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T07:48:31.315547Z",
+  "updated_at": "2026-12-16T09:08:05.570128Z",
   "stories": [
     {
-      "title": "I don't want to brag but I solved cell phones in the classroom",
-      "score": 186
-    },
-    {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 557
+      "score": 621
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 2085
+      "score": 2151
     },
     {
       "title": "AI attack tools are making margin calls on tech debt",
-      "score": 158
+      "score": 197
     },
     {
       "title": "OpenPilot 1.0",
-      "score": 796
+      "score": 839
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "score": 369
     }
   ]
 }
