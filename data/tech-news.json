@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T02:45:05.671059Z",
+  "updated_at": "2026-12-16T03:22:34.010068Z",
   "stories": [
     {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "score": 194
+      "score": 250
     },
     {
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "score": 1820
+      "score": 1860
     },
     {
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "score": 337
+      "score": 341
     },
     {
       "title": "OpenPilot 1.0",
-      "score": 621
+      "score": 636
     },
     {
       "title": "Gemini Decision 2",
-      "score": 216
+      "score": 243
     }
   ]
 }
