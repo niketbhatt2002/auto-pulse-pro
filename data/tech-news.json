@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T19:22:10.985036Z",
+  "updated_at": "2026-12-16T19:43:24.564320Z",
   "stories": [
     {
-      "title": "Gemini Titanium",
-      "score": 466
+      "title": "The End of Anna's Archive",
+      "score": 302
     },
     {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "score": 277
+      "title": "Gemini Titanium",
+      "score": 489
     },
     {
       "title": "Micron and Apple expand partnership with American-made memory",
-      "score": 294
+      "score": 307
+    },
+    {
+      "title": "Toronto approves one-year data centre moratorium",
+      "score": 51
     },
     {
       "title": "AI undermines decades of research on effective problem solving",
-      "score": 144
-    },
-    {
-      "title": "Opensky \u2013 Open-source alternative to OpenAI Skydive",
-      "score": 260
+      "score": 162
     }
   ]
 }
