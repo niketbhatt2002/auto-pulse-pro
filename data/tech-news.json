@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-16T23:15:53.163171Z",
+  "updated_at": "2026-12-17T01:19:00.335169Z",
   "stories": [
     {
       "title": "The end of Anna's Archive",
-      "score": 1886
+      "score": 2266
+    },
+    {
+      "title": "I don't want your goddamn Claude output",
+      "score": 696
     },
     {
       "title": "Own Your Phone Initiative",
-      "score": 478
+      "score": 652
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "score": 184
+      "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+      "score": 151
     },
     {
       "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "score": 264
-    },
-    {
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "score": 204
+      "score": 312
     }
   ]
 }
