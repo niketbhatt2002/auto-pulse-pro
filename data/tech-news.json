@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17T03:07:33.764725Z",
+  "updated_at": "2026-12-17T12:14:23.903204Z",
   "stories": [
     {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "score": 493
+      "score": 1758
     },
     {
       "title": "The end of Anna's Archive",
-      "score": 2483
+      "score": 3386
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "score": 184
     },
     {
       "title": "Own Your Phone",
-      "score": 756
+      "score": 1350
     },
     {
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "score": 141
-    },
-    {
-      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-      "score": 43
+      "title": "2027 is prime year",
+      "score": 145
     }
   ]
 }
