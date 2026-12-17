@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17T17:02:54.224595Z",
+  "updated_at": "2026-12-17T18:52:30.657610Z",
   "stories": [
     {
       "title": "Bill C-22's passage is a generational mistake",
-      "score": 570
+      "score": 834
     },
     {
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
-      "score": 304
+      "score": 539
     },
     {
-      "title": "Mistral 5 Flash and Nano",
-      "score": 107
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "score": 251
     },
     {
-      "title": "Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists",
-      "score": 102
+      "title": "Mistral 5 Nano and Flash",
+      "score": 47
     },
     {
-      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
-      "score": 133
+      "title": "Claude Conjectures",
+      "score": 175
     }
   ]
 }
