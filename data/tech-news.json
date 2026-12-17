@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-17T13:56:14.790269Z",
+  "updated_at": "2026-12-17T14:47:15.979004Z",
   "stories": [
     {
+      "title": "Bill C-22's passage is a generational mistake",
+      "score": 58
+    },
+    {
+      "title": "Thailand to charge $13 entry fee",
+      "score": 72
+    },
+    {
       "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "score": 1984
+      "score": 2108
+    },
+    {
+      "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets \u2013 command injection",
+      "score": 29
     },
     {
       "title": "The end of Anna's Archive",
-      "score": 3511
-    },
-    {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "score": 338
-    },
-    {
-      "title": "Own Your Phone",
-      "score": 1445
-    },
-    {
-      "title": "2027 is prime year",
-      "score": 197
+      "score": 3577
     }
   ]
 }
