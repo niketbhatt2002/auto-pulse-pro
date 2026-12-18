@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T15:40:05.662993Z",
+  "updated_at": "2026-12-18T15:59:10.855458Z",
   "stories": [
     {
       "title": "Long Live Anna's Archive",
-      "score": 314
+      "score": 378
     },
     {
       "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "score": 72
+      "score": 103
+    },
+    {
+      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
+      "score": 42
     },
     {
       "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "score": 31
+      "score": 36
     },
     {
       "title": "IP address retention by ISPs approved in Germany",
-      "score": 316
-    },
-    {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "score": 270
+      "score": 331
     }
   ]
 }
