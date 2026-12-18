@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T20:51:41.075246Z",
+  "updated_at": "2026-12-18T23:25:12.067513Z",
   "stories": [
     {
       "title": "Anna's Archive Torrent Swarm Triage",
-      "score": 517
+      "score": 776
     },
     {
-      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-      "score": 92
+      "title": "Muse Glimmer 1.5",
+      "score": 173
     },
     {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-      "score": 21
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "score": 119
     },
     {
-      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-      "score": 318
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "score": 155
     },
     {
-      "title": "Gemini Helium",
-      "score": 447
+      "title": "New versions of CockroachDB are going to be closed source",
+      "score": 140
     }
   ]
 }
