@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T18:41:45.800403Z",
+  "updated_at": "2026-12-18T20:51:41.075246Z",
   "stories": [
     {
       "title": "Anna's Archive Torrent Swarm Triage",
-      "score": 140
+      "score": 517
     },
     {
-      "title": "Long Live Anna's Archive",
-      "score": 868
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "score": 92
+    },
+    {
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "score": 21
     },
     {
       "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-      "score": 223
+      "score": 318
     },
     {
       "title": "Gemini Helium",
-      "score": 298
-    },
-    {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "score": 221
+      "score": 447
     }
   ]
 }
