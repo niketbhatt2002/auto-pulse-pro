@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T15:59:10.855458Z",
+  "updated_at": "2026-12-18T16:36:02.438844Z",
   "stories": [
     {
       "title": "Long Live Anna's Archive",
-      "score": 378
+      "score": 504
+    },
+    {
+      "title": "GPT\u2011Live\u20111.2 with full-duplex video",
+      "score": 81
     },
     {
       "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "score": 103
+      "score": 159
     },
     {
-      "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
-      "score": 42
+      "title": "Anthropic's Rattle Language",
+      "score": 33
     },
     {
-      "title": "Using Apple's foundation models in Wolfram Language sessions",
-      "score": 36
-    },
-    {
-      "title": "IP address retention by ISPs approved in Germany",
-      "score": 331
+      "title": "Gemini Helium",
+      "score": 6
     }
   ]
 }
