@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T02:00:42.484115Z",
+  "updated_at": "2026-12-18T11:52:47.946481Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
-      "stars": 26176
+      "stars": 28374
     },
     {
       "name": "saadkamal/opensky",
-      "stars": 4883
-    },
-    {
-      "name": "anomalyco/blood",
-      "stars": 2390
+      "stars": 5289
     },
     {
       "name": "lymvista/DeskDive",
-      "stars": 2324
+      "stars": 2676
+    },
+    {
+      "name": "anomalyco/blood",
+      "stars": 2426
     },
     {
       "name": "azakhary/humanoit",
-      "stars": 1644
+      "stars": 1911
     }
   ]
 }

@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T02:00:41.944233Z",
+  "updated_at": "2026-12-18T11:52:46.978781Z",
   "stories": [
     {
+      "title": "IP address retention by ISPs approved in Germany",
+      "score": 37
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "score": 477
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "score": 98
+    },
+    {
+      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "score": 305
+    },
+    {
       "title": "Mistral 5 Nano and Flash",
-      "score": 969
-    },
-    {
-      "title": "Bill C-22's passage is a generational mistake",
-      "score": 1276
-    },
-    {
-      "title": "Mathocalypse Tracker",
-      "score": 49
-    },
-    {
-      "title": "Keycloak authentication bypass/account takeover vulnerability",
-      "score": 277
-    },
-    {
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "score": 810
+      "score": 1431
     }
   ]
 }
