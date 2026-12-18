@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T16:36:02.438844Z",
+  "updated_at": "2026-12-18T18:41:45.800403Z",
   "stories": [
     {
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "score": 140
+    },
+    {
       "title": "Long Live Anna's Archive",
-      "score": 504
+      "score": 868
     },
     {
       "title": "GPT\u2011Live\u20111.2 with full-duplex video",
-      "score": 81
-    },
-    {
-      "title": "Contabo got pwned. How bad is it? They'd like to know too",
-      "score": 159
-    },
-    {
-      "title": "Anthropic's Rattle Language",
-      "score": 33
+      "score": 223
     },
     {
       "title": "Gemini Helium",
-      "score": 6
+      "score": 298
+    },
+    {
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "score": 221
     }
   ]
 }
