@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T13:34:25.629145Z",
+  "updated_at": "2026-12-18T14:35:30.096985Z",
   "stories": [
     {
       "title": "Show HN: Everything Is Shit Now",
-      "score": 228
+      "score": 519
+    },
+    {
+      "title": "Long Live Anna's Archive",
+      "score": 105
     },
     {
       "title": "IP address retention by ISPs approved in Germany",
-      "score": 208
+      "score": 274
     },
     {
       "title": "Lies, Damned Lies, and AI Benchmarks",
-      "score": 186
+      "score": 230
     },
     {
       "title": "The Hacker News community in your city",
-      "score": 559
-    },
-    {
-      "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "score": 374
+      "score": 590
     }
   ]
 }
