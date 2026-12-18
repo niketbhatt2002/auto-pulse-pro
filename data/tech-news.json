@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T11:52:46.978781Z",
+  "updated_at": "2026-12-18T13:34:25.629145Z",
   "stories": [
     {
-      "title": "IP address retention by ISPs approved in Germany",
-      "score": 37
+      "title": "Show HN: Everything Is Shit Now",
+      "score": 228
     },
     {
-      "title": "The Hacker News community in your city",
-      "score": 477
+      "title": "IP address retention by ISPs approved in Germany",
+      "score": 208
     },
     {
       "title": "Lies, Damned Lies, and AI Benchmarks",
-      "score": 98
+      "score": 186
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "score": 559
     },
     {
       "title": "NoModem \u2013 LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "score": 305
-    },
-    {
-      "title": "Mistral 5 Nano and Flash",
-      "score": 1431
+      "score": 374
     }
   ]
 }
