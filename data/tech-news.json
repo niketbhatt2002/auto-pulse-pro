@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T23:25:12.067513Z",
+  "updated_at": "2026-12-19T01:57:23.685831Z",
   "stories": [
     {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "score": 234
+    },
+    {
       "title": "Anna's Archive Torrent Swarm Triage",
-      "score": 776
+      "score": 884
     },
     {
       "title": "Muse Glimmer 1.5",
-      "score": 173
+      "score": 308
     },
     {
       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "score": 119
-    },
-    {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "score": 155
+      "score": 174
     },
     {
       "title": "New versions of CockroachDB are going to be closed source",
-      "score": 140
+      "score": 219
     }
   ]
 }

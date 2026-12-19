@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-18T23:25:12.718066Z",
+  "updated_at": "2026-12-19T01:57:24.248124Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
-      "stars": 30498
+      "stars": 30790
     },
     {
       "name": "anthropics/rattle",
-      "stars": 7581
+      "stars": 9302
     },
     {
       "name": "saadkamal/opensky",
-      "stars": 5663
+      "stars": 5706
     },
     {
       "name": "lymvista/DeskDive",
-      "stars": 3259
+      "stars": 3350
     },
     {
-      "name": "anomalyco/blood",
-      "stars": 2483
+      "name": "jonathanmuller/NoModem",
+      "stars": 2539
     }
   ]
 }
