@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T13:58:56.830259Z",
+  "updated_at": "2026-12-20T15:08:54.240604Z",
   "stories": [
     {
       "title": "Block Anthropic traffic from your websites",
-      "score": 278
+      "score": 530
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 145
+      "score": 176
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "score": 279
+      "score": 314
+    },
+    {
+      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
+      "score": 48
     },
     {
       "title": "We Still Need to Memorise",
-      "score": 100
-    },
-    {
-      "title": "40C3 \u2013 Schedule Calendar",
-      "score": 43
+      "score": 135
     }
   ]
 }
