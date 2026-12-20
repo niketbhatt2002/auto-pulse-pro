@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T15:56:21.658764Z",
+  "updated_at": "2026-12-20T18:11:39.432060Z",
   "stories": [
     {
-      "title": "Block Anthropic traffic from your websites",
-      "score": 690
+      "title": "It's already too late",
+      "score": 366
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 206
+      "score": 284
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "score": 1061
+    },
+    {
+      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+      "score": 14
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "score": 348
-    },
-    {
-      "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
-      "score": 72
-    },
-    {
-      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
-      "score": 43
+      "score": 425
     }
   ]
 }
