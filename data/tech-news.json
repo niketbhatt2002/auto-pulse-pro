@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T18:11:39.432060Z",
+  "updated_at": "2026-12-20T20:20:37.237271Z",
   "stories": [
     {
-      "title": "It's already too late",
-      "score": 366
+      "title": "3FS: High Performance Distributed Filesystem",
+      "score": 135
+    },
+    {
+      "title": "Mistral 5 Architecture Notes",
+      "score": 170
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "score": 67
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "score": 160
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 284
-    },
-    {
-      "title": "Block Anthropic traffic from your websites",
-      "score": 1061
-    },
-    {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "score": 14
-    },
-    {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "score": 425
+      "score": 358
     }
   ]
 }
