@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T20:20:37.237271Z",
+  "updated_at": "2026-12-20T23:10:11.679542Z",
   "stories": [
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "score": 135
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "score": 242
     },
     {
       "title": "Mistral 5 Architecture Notes",
-      "score": 170
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "score": 67
+      "score": 280
     },
     {
       "title": "Ask HN: What are your predictions for 2027?",
-      "score": 160
+      "score": 299
     },
     {
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 358
+      "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
+      "score": 89
+    },
+    {
+      "title": "Iskierka \u2013 programming language for synthetic data generation",
+      "score": 29
     }
   ]
 }
