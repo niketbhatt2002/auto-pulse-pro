@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-20T11:29:28.860013Z",
+  "updated_at": "2026-12-20T12:59:53.260081Z",
   "stories": [
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "score": 192
+      "title": "Block Anthropic traffic from your websites",
+      "score": 64
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 52
+      "score": 121
     },
     {
-      "title": "The reconstructed Simula 1986 standard is now available",
-      "score": 82
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "score": 245
     },
     {
       "title": "We Still Need to Memorise",
-      "score": 28
+      "score": 72
     },
     {
-      "title": "Show HN: Supergif \u2013 Rethinking GIF compression 38 years later",
-      "score": 41
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "score": 101
     }
   ]
 }
