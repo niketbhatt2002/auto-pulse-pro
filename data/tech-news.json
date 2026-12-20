@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-20T15:28:56.956427Z",
+  "updated_at": "2026-12-20T15:56:21.658764Z",
   "stories": [
     {
       "title": "Block Anthropic traffic from your websites",
-      "score": 608
+      "score": 690
     },
     {
       "title": "Show HN: A web browser for going down rabbit holes",
-      "score": 191
+      "score": 206
     },
     {
       "title": "TypeScript's new Content Mapper API is a big deal",
-      "score": 333
+      "score": 348
     },
     {
       "title": "Rome: Rise and Fall \u2013 A new C64 strategy game",
-      "score": 58
+      "score": 72
     },
     {
-      "title": "Future of AI",
+      "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "score": 43
     }
   ]
