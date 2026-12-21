@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21T18:45:37.250124Z",
+  "updated_at": "2026-12-21T19:36:36.163342Z",
   "stories": [
     {
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "score": 234
+    },
+    {
       "title": "Pi Roam",
-      "score": 262
+      "score": 373
     },
     {
-      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "score": 160
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
+      "score": 58
     },
     {
-      "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-      "score": 250
+      "title": "Claude sabotaged latest Strata 0.2.35 release",
+      "score": 147
     },
     {
-      "title": "The Anti-Singularity",
-      "score": 157
-    },
-    {
-      "title": "Darktable 5.8.0",
-      "score": 169
+      "title": "Google Antigravity on Android and iOS",
+      "score": 107
     }
   ]
 }
