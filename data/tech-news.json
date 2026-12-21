@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21T21:58:07.498086Z",
+  "updated_at": "2026-12-21T23:18:34.177019Z",
   "stories": [
     {
       "title": "Opus 5.6 and Sonnet 5.6",
-      "score": 673
+      "score": 822
     },
     {
       "title": "Don't cancel your subscriptions, open-source your traces",
-      "score": 190
+      "score": 384
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "score": 217
     },
     {
       "title": "Pi Roam",
-      "score": 555
-    },
-    {
-      "title": "Starship Flight 16",
-      "score": 75
+      "score": 616
     },
     {
       "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "score": 48
+      "score": 121
     }
   ]
 }
