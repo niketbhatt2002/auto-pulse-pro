@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21T16:31:32.705372Z",
+  "updated_at": "2026-12-21T17:27:27.129286Z",
   "stories": [
     {
       "title": "Anthropic Wants to End Humanity's Good Fortunes",
-      "score": 432
+      "score": 678
+    },
+    {
+      "title": "Pi Roam",
+      "score": 32
     },
     {
       "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-      "score": 45
+      "score": 91
     },
     {
       "title": "GPT\u2011Ada helps physicists make progress on decades-old problems",
-      "score": 149
+      "score": 209
     },
     {
       "title": "The Anti-Singularity",
-      "score": 73
-    },
-    {
-      "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
-      "score": 93
+      "score": 107
     }
   ]
 }
