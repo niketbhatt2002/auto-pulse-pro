@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21T20:02:10.825625Z",
+  "updated_at": "2026-12-21T21:58:08.400346Z",
   "repos": [
     {
       "name": "walidboulanouar/freefall",
-      "stars": 38282
+      "stars": 38405
     },
     {
       "name": "anthropics/rattle",
-      "stars": 29044
+      "stars": 29380
     },
     {
       "name": "the-shop/mitnc",
-      "stars": 19147
+      "stars": 19290
     },
     {
       "name": "jonathanmuller/NoModem",
-      "stars": 9311
+      "stars": 9397
     },
     {
       "name": "azakhary/humanoit",
-      "stars": 6143
+      "stars": 6187
     }
   ]
 }
