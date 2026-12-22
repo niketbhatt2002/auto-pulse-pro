@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T13:20:25.380881Z",
+  "updated_at": "2026-12-22T14:45:12.768989Z",
   "stories": [
     {
+      "title": "Linux on Apple Silicon M1-M6",
+      "score": 85
+    },
+    {
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "score": 951
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "score": 526
-    },
-    {
-      "title": "\"I can't give you that tokenizer\"",
-      "score": 2364
+      "score": 1168
     },
     {
       "title": "Bosch launches official heat pump APIs for local and remote access",
-      "score": 51
+      "score": 173
     },
     {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "score": 836
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "score": 58
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "score": 768
     }
   ]
 }
