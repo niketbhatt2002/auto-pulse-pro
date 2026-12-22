@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T01:59:00.427517Z",
+  "updated_at": "2026-12-22T03:44:39.882581Z",
   "stories": [
     {
       "title": "Opus 5.6 can't write a tokenizer",
-      "score": 763
+      "score": 1095
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "score": 193
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "score": 118
     },
     {
       "title": "Opus 5.6 and Sonnet 5.6",
-      "score": 979
+      "score": 1041
     },
     {
       "title": "Don't cancel your subscriptions, open-source your traces",
-      "score": 632
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "score": 63
-    },
-    {
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "score": 443
+      "score": 737
     }
   ]
 }
