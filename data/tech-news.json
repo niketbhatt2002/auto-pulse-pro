@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T16:33:51.096949Z",
+  "updated_at": "2026-12-22T17:18:36.277638Z",
   "stories": [
     {
-      "title": "Linux on Apple Silicon M1-M6",
-      "score": 379
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "score": 279
     },
     {
       "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "score": 235
+      "score": 278
     },
     {
       "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "score": 1351
+      "score": 1411
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "score": 438
     },
     {
       "title": "Bosch launches official heat pump APIs for local and remote access",
-      "score": 259
-    },
-    {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "score": 25
+      "score": 296
     }
   ]
 }
