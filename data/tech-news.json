@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-21T23:18:34.177019Z",
+  "updated_at": "2026-12-22T01:59:00.427517Z",
   "stories": [
     {
+      "title": "Opus 5.6 can't write a tokenizer",
+      "score": 763
+    },
+    {
       "title": "Opus 5.6 and Sonnet 5.6",
-      "score": 822
+      "score": 979
     },
     {
       "title": "Don't cancel your subscriptions, open-source your traces",
-      "score": 384
+      "score": 632
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "score": 63
     },
     {
       "title": "Upload your agent logs to accelerate open-source LLM research",
-      "score": 217
-    },
-    {
-      "title": "Pi Roam",
-      "score": 616
-    },
-    {
-      "title": "Portugal's largest bank shuts website and app after cyberattack",
-      "score": 121
+      "score": 443
     }
   ]
 }
