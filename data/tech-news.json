@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T03:44:39.882581Z",
+  "updated_at": "2026-12-22T13:20:25.380881Z",
   "stories": [
     {
-      "title": "Opus 5.6 can't write a tokenizer",
-      "score": 1095
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "score": 951
     },
     {
-      "title": "Kimi K3.2 Flash",
-      "score": 193
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "score": 526
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "score": 2364
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "score": 51
     },
     {
       "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "score": 118
-    },
-    {
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "score": 1041
-    },
-    {
-      "title": "Don't cancel your subscriptions, open-source your traces",
-      "score": 737
+      "score": 836
     }
   ]
 }
