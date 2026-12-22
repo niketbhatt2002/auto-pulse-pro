@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T14:45:12.768989Z",
+  "updated_at": "2026-12-22T15:28:43.787026Z",
   "stories": [
     {
       "title": "Linux on Apple Silicon M1-M6",
-      "score": 85
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
-      "score": 1168
-    },
-    {
-      "title": "Bosch launches official heat pump APIs for local and remote access",
-      "score": 173
+      "score": 229
     },
     {
       "title": "Endometriosis: A Cancer-Like Phenomenon",
-      "score": 58
+      "score": 139
     },
     {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "score": 768
+      "title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "score": 1247
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "score": 206
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "score": 2535
     }
   ]
 }
