@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T15:25:20.137979Z",
+  "updated_at": "2026-12-23T16:25:05.049221Z",
   "stories": [
     {
-      "title": "Undocumented Hacker News Features",
-      "score": 220
-    },
-    {
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "score": 76
+      "score": 136
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "score": 1025
+      "score": 1172
     },
     {
-      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
-      "score": 22
+      "title": "Undocumented Hacker News Features",
+      "score": 319
     },
     {
-      "title": "GLM-5.4 Weights Released",
-      "score": 57
+      "title": "The UK Web Archive: continuing our work behind the scenes",
+      "score": 59
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "score": 232
     }
   ]
 }

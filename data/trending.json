@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T15:25:21.080698Z",
+  "updated_at": "2026-12-23T16:25:05.766632Z",
   "repos": [
     {
       "name": "anthropics/rattle",
-      "stars": 32124
+      "stars": 32170
     },
     {
       "name": "the-shop/mitnc",
-      "stars": 23178
+      "stars": 23229
     },
     {
       "name": "jonathanmuller/NoModem",
-      "stars": 10893
+      "stars": 10910
     },
     {
       "name": "Bndrwe/bob",
-      "stars": 3369
+      "stars": 3376
     },
     {
       "name": "21ar/open-ui",
-      "stars": 3323
+      "stars": 3356
     }
   ]
 }
