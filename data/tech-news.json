@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T03:12:59.030750Z",
+  "updated_at": "2026-12-23T12:58:50.632461Z",
   "stories": [
     {
-      "title": "Starship Caught",
-      "score": 1110
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "score": 592
     },
     {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "score": 546
+      "title": "Moonshot Kimi 3.2 Flash",
+      "score": 238
     },
     {
-      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "score": 1336
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "score": 183
     },
     {
-      "title": "OpenRouter Introduces \"Verified ZDR\"",
-      "score": 372
+      "title": "The PhD System in Mathematics",
+      "score": 68
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "score": 195
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "score": 244
     }
   ]
 }
