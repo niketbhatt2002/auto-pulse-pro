@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T19:50:50.718592Z",
+  "updated_at": "2026-12-23T21:40:14.482008Z",
   "stories": [
     {
       "title": "Shellvetica",
-      "score": 490
+      "score": 693
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "score": 130
+      "score": 239
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "score": 61
     },
     {
       "title": "Beating optimized CUDA with ordinary Rust",
-      "score": 184
+      "score": 234
     },
     {
-      "title": "No human or AI has collected our security bounty yet",
-      "score": 41
-    },
-    {
-      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "score": 261
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "score": 119
     }
   ]
 }
