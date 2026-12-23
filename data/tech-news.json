@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T16:56:20.676281Z",
+  "updated_at": "2026-12-23T17:42:54.838454Z",
   "stories": [
     {
+      "title": "Shellvetica",
+      "score": 102
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "score": 68
+    },
+    {
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "score": 170
+      "score": 211
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "score": 1248
+      "score": 1358
     },
     {
-      "title": "OpenAI also becomes unusable \u2013 what next?",
-      "score": 37
-    },
-    {
-      "title": "Undocumented Hacker News Features",
-      "score": 349
-    },
-    {
-      "title": "Companies Race to Make Their Cochlear Implants Invisible",
-      "score": 63
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "score": 385
     }
   ]
 }
