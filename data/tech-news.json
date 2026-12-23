@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T12:58:50.632461Z",
+  "updated_at": "2026-12-23T14:36:13.102993Z",
   "stories": [
     {
+      "title": "Undocumented Hacker News Features",
+      "score": 110
+    },
+    {
+      "title": "The Great AI Freakout Is Coming",
+      "score": 43
+    },
+    {
       "title": "Tell HN: Claude Is Stopping My Everything",
-      "score": 592
+      "score": 903
+    },
+    {
+      "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "score": 35
     },
     {
       "title": "Moonshot Kimi 3.2 Flash",
-      "score": 238
-    },
-    {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "score": 183
-    },
-    {
-      "title": "The PhD System in Mathematics",
-      "score": 68
-    },
-    {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "score": 244
+      "score": 283
     }
   ]
 }
