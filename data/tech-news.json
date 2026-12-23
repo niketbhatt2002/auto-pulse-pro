@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T14:36:13.102993Z",
+  "updated_at": "2026-12-23T15:25:20.137979Z",
   "stories": [
     {
       "title": "Undocumented Hacker News Features",
-      "score": 110
-    },
-    {
-      "title": "The Great AI Freakout Is Coming",
-      "score": 43
-    },
-    {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "score": 903
+      "score": 220
     },
     {
       "title": "Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "score": 35
+      "score": 76
     },
     {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "score": 283
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "score": 1025
+    },
+    {
+      "title": "Is Technological Stagnation Behind Construction's Poor Productivity?",
+      "score": 22
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "score": 57
     }
   ]
 }
