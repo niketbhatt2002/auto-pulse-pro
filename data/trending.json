@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-22T21:42:45.391097Z",
+  "updated_at": "2026-12-23T00:12:46.285930Z",
   "repos": [
     {
       "name": "anthropics/rattle",
-      "stars": 31415
+      "stars": 31498
     },
     {
       "name": "the-shop/mitnc",
-      "stars": 21852
+      "stars": 21981
     },
     {
       "name": "jonathanmuller/NoModem",
-      "stars": 10523
-    },
-    {
-      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "stars": 3276
+      "stars": 10580
     },
     {
       "name": "Bndrwe/bob",
-      "stars": 3029
+      "stars": 3048
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 2686
     }
   ]
 }
