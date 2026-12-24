@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-24T21:42:28.132120Z",
+  "updated_at": "2026-12-24T23:57:49.429427Z",
   "stories": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "score": 616
-    },
-    {
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "score": 194
+      "score": 857
     },
     {
       "title": "Getting Started with Open Models",
-      "score": 322
+      "score": 562
+    },
+    {
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "score": 225
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "score": 72
     },
     {
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "score": 342
-    },
-    {
-      "title": "Roc is sans-io",
-      "score": 33
+      "score": 384
     }
   ]
 }
