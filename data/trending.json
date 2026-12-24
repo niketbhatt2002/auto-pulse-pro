@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-24T15:18:12.344091Z",
+  "updated_at": "2026-12-24T16:14:48.871069Z",
   "repos": [
     {
       "name": "the-shop/mitnc",
-      "stars": 23951
+      "stars": 23974
     },
     {
       "name": "21ar/open-ui",
-      "stars": 4045
+      "stars": 4074
     },
     {
       "name": "Bndrwe/bob",
-      "stars": 3754
+      "stars": 3763
     },
     {
       "name": "Taichu-AI/ZDTaichu5.1-4B",
@@ -19,7 +19,7 @@
     },
     {
       "name": "PycKamil/skyfall",
-      "stars": 2479
+      "stars": 2503
     }
   ]
 }
