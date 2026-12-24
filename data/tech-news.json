@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-23T21:40:14.482008Z",
+  "updated_at": "2026-12-24T00:00:01.435286Z",
   "stories": [
     {
+      "title": "We are entering the software singularity",
+      "score": 262
+    },
+    {
       "title": "Shellvetica",
-      "score": 693
+      "score": 878
     },
     {
       "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "score": 239
+      "score": 308
     },
     {
       "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-      "score": 61
+      "score": 116
     },
     {
-      "title": "Beating optimized CUDA with ordinary Rust",
-      "score": 234
-    },
-    {
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "score": 119
+      "title": "Paged Out Issue #10 [pdf]",
+      "score": 111
     }
   ]
 }
