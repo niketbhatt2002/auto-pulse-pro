@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T16:22:44.800421Z",
+  "updated_at": "2026-12-25T16:56:30.814194Z",
   "stories": [
     {
       "title": "Found a backdoor on my NixOS laptop",
-      "score": 158
+      "score": 211
     },
     {
       "title": "The Grug Brained Developer (2022)",
-      "score": 307
+      "score": 347
     },
     {
-      "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "score": 134
+      "title": "Inference Cooperative is AI under users' control",
+      "score": 28
     },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "score": 32
+      "score": 60
     },
     {
-      "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "score": 464
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "score": 150
     }
   ]
 }
