@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-24T23:57:49.429427Z",
+  "updated_at": "2026-12-25T02:57:06.080011Z",
   "stories": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "score": 857
+      "score": 1108
     },
     {
       "title": "Getting Started with Open Models",
-      "score": 562
+      "score": 762
     },
     {
       "title": "Backdoor in upstream anacron since Dec 2025",
-      "score": 225
+      "score": 354
     },
     {
       "title": "A full 0-click AirDrop chain from a TLS bug",
-      "score": 72
+      "score": 162
     },
     {
       "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "score": 384
+      "score": 430
     }
   ]
 }

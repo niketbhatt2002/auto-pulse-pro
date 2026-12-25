@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-24T23:57:50.440427Z",
+  "updated_at": "2026-12-25T02:57:06.761131Z",
   "repos": [
     {
       "name": "the-shop/mitnc",
-      "stars": 24085
+      "stars": 24203
     },
     {
       "name": "21ar/open-ui",
-      "stars": 4226
-    },
-    {
-      "name": "Bndrwe/bob",
-      "stars": 3832
+      "stars": 4279
     },
     {
       "name": "PycKamil/skyfall",
-      "stars": 2648
+      "stars": 2681
     },
     {
-      "name": "Taichu-AI/ZDTaichu5.1-4B",
-      "stars": 2518
+      "name": "khanhduytran0/3uFPSync",
+      "stars": 2163
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 2093
     }
   ]
 }
