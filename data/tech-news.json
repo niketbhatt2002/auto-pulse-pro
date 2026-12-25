@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T15:23:36.931533Z",
+  "updated_at": "2026-12-25T16:22:44.800421Z",
   "stories": [
     {
-      "title": "The Grug Brained Developer",
-      "score": 214
-    },
-    {
-      "title": "Ruby 4.1.0 Released",
-      "score": 114
-    },
-    {
       "title": "Found a backdoor on my NixOS laptop",
-      "score": 32
+      "score": 158
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "score": 307
     },
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "score": 107
+      "score": 134
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "score": 32
     },
     {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "score": 344
+      "score": 464
     }
   ]
 }
