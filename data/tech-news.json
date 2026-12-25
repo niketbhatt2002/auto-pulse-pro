@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T02:57:06.080011Z",
+  "updated_at": "2026-12-25T12:56:22.359738Z",
   "stories": [
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "score": 1108
+      "score": 1682
+    },
+    {
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "score": 168
+    },
+    {
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "score": 880
     },
     {
       "title": "Getting Started with Open Models",
-      "score": 762
+      "score": 1197
     },
     {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "score": 354
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "score": 162
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "score": 430
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "score": 17
     }
   ]
 }
