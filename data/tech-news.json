@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T12:56:22.359738Z",
+  "updated_at": "2026-12-25T14:28:38.627246Z",
   "stories": [
     {
+      "title": "The Grug Brained Developer",
+      "score": 82
+    },
+    {
+      "title": "Ruby 4.1.0 Released",
+      "score": 83
+    },
+    {
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "score": 66
+    },
+    {
       "title": "Open-source AI backers are organizing for a Washington fight",
-      "score": 1682
+      "score": 1748
     },
     {
-      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
-      "score": 168
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "score": 880
-    },
-    {
-      "title": "Getting Started with Open Models",
-      "score": 1197
-    },
-    {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "score": 17
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "score": 210
     }
   ]
 }
