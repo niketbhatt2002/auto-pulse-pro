@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T17:28:47.345839Z",
+  "updated_at": "2026-12-25T19:38:29.865774Z",
   "repos": [
     {
       "name": "the-shop/mitnc",
-      "stars": 24631
-    },
-    {
-      "name": "21ar/open-ui",
-      "stars": 4526
+      "stars": 24658
     },
     {
       "name": "yetone/alma",
-      "stars": 4522
+      "stars": 4662
+    },
+    {
+      "name": "21ar/open-ui",
+      "stars": 4549
     },
     {
       "name": "PycKamil/skyfall",
-      "stars": 2870
+      "stars": 2890
     },
     {
       "name": "cvhris144/uncensored-ai-photo-video-generators",
-      "stars": 2462
+      "stars": 2517
     }
   ]
 }
