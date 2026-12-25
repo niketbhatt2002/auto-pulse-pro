@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T14:28:38.627246Z",
+  "updated_at": "2026-12-25T15:23:36.931533Z",
   "stories": [
     {
       "title": "The Grug Brained Developer",
-      "score": 82
+      "score": 214
     },
     {
       "title": "Ruby 4.1.0 Released",
-      "score": 83
+      "score": 114
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "score": 32
     },
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
-      "score": 66
-    },
-    {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "score": 1748
+      "score": 107
     },
     {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
-      "score": 210
+      "score": 344
     }
   ]
 }
