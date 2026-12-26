@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T20:31:49.296750Z",
+  "updated_at": "2026-12-26T23:26:32.966307Z",
   "stories": [
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 492
+      "score": 678
+    },
+    {
+      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "score": 98
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "score": 85
     },
     {
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "score": 141
+      "score": 220
     },
     {
       "title": "Tell HN: Everyone is building something and no one is using anything",
-      "score": 849
-    },
-    {
-      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "score": 87
-    },
-    {
-      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-      "score": 99
+      "score": 1157
     }
   ]
 }
