@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T15:35:48.322268Z",
+  "updated_at": "2026-12-26T15:57:42.573693Z",
   "stories": [
     {
-      "title": "Simpler, Faster, Alternative to Nix",
-      "score": 139
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "score": 35
     },
     {
       "title": "We are investigating a security incident affecting the Gem platform",
-      "score": 22
+      "score": 34
+    },
+    {
+      "title": "Simpler, Faster, Alternative to Nix",
+      "score": 153
     },
     {
       "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "score": 151
+      "score": 161
     },
     {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "score": 4
-    },
-    {
-      "title": "Lost our home in Georgia to eminent domain for a data center",
-      "score": 171
+      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+      "score": 46
     }
   ]
 }
