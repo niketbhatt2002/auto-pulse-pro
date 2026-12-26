@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T14:36:42.626204Z",
+  "updated_at": "2026-12-26T15:35:48.322268Z",
   "stories": [
     {
       "title": "Simpler, Faster, Alternative to Nix",
-      "score": 89
+      "score": 139
+    },
+    {
+      "title": "We are investigating a security incident affecting the Gem platform",
+      "score": 22
     },
     {
       "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "score": 128
+      "score": 151
+    },
+    {
+      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "score": 4
     },
     {
       "title": "Lost our home in Georgia to eminent domain for a data center",
-      "score": 83
-    },
-    {
-      "title": "Freenet 1.0",
-      "score": 1274
-    },
-    {
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "score": 16
+      "score": 171
     }
   ]
 }

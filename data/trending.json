@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T14:36:43.333324Z",
+  "updated_at": "2026-12-26T15:51:39.022124Z",
   "repos": [
     {
       "name": "yetone/alma",
-      "stars": 5920
+      "stars": 5990
     },
     {
       "name": "fursonek/smooth",
-      "stars": 5058
+      "stars": 5300
     },
     {
       "name": "21ar/open-ui",
-      "stars": 4850
+      "stars": 4876
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 1877
+      "stars": 2081
     },
     {
       "name": "vunokfertoas/codex-jailbreak",
-      "stars": 1587
+      "stars": 1588
     }
   ]
 }
