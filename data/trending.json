@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-25T23:45:36.601966Z",
+  "updated_at": "2026-12-26T02:50:54.179186Z",
   "repos": [
     {
-      "name": "the-shop/mitnc",
-      "stars": 24694
-    },
-    {
       "name": "yetone/alma",
-      "stars": 4806
+      "stars": 5059
     },
     {
       "name": "21ar/open-ui",
-      "stars": 4613
-    },
-    {
-      "name": "PycKamil/skyfall",
-      "stars": 2919
+      "stars": 4682
     },
     {
       "name": "fursonek/smooth",
-      "stars": 2648
+      "stars": 3038
+    },
+    {
+      "name": "cvhris144/uncensored-ai-photo-video-generators",
+      "stars": 2595
+    },
+    {
+      "name": "vunokfertoas/codex-jailbreak",
+      "stars": 1581
     }
   ]
 }
