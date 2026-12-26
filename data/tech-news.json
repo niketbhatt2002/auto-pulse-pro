@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T18:41:37.636638Z",
+  "updated_at": "2026-12-26T20:31:49.296750Z",
   "stories": [
     {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 293
-    },
-    {
-      "title": "Everyone is building something and no one is using anything",
-      "score": 566
+      "score": 492
     },
     {
       "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "score": 42
+      "score": 141
     },
     {
-      "title": "Global Blackboard service outage due to security incident",
-      "score": 68
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "score": 849
     },
     {
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "score": 28
+      "score": 87
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "score": 99
     }
   ]
 }
