@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T15:57:42.573693Z",
+  "updated_at": "2026-12-26T16:45:12.602370Z",
   "stories": [
     {
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "score": 35
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "score": 49
+    },
+    {
+      "title": "Everyone is building something and no one is using anything",
+      "score": 193
+    },
+    {
+      "title": "Global Blackboard service outage due to security incident",
+      "score": 12
     },
     {
       "title": "We are investigating a security incident affecting the Gem platform",
-      "score": 34
+      "score": 48
     },
     {
-      "title": "Simpler, Faster, Alternative to Nix",
-      "score": 153
-    },
-    {
-      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
-      "score": 161
-    },
-    {
-      "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-      "score": 46
+      "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+      "score": 117
     }
   ]
 }

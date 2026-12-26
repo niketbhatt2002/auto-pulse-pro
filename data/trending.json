@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T15:57:43.354546Z",
+  "updated_at": "2026-12-26T16:45:13.353587Z",
   "repos": [
     {
       "name": "yetone/alma",
-      "stars": 6001
+      "stars": 6038
     },
     {
       "name": "fursonek/smooth",
-      "stars": 5317
+      "stars": 5430
     },
     {
       "name": "21ar/open-ui",
-      "stars": 4878
+      "stars": 4892
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 2093
+      "stars": 2209
     },
     {
-      "name": "vunokfertoas/codex-jailbreak",
-      "stars": 1588
+      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "stars": 1641
     }
   ]
 }
