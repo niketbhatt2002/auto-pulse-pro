@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-26T16:45:13.353587Z",
+  "updated_at": "2026-12-26T18:41:38.429961Z",
   "repos": [
     {
       "name": "yetone/alma",
-      "stars": 6038
+      "stars": 6091
     },
     {
       "name": "fursonek/smooth",
-      "stars": 5430
+      "stars": 5679
     },
     {
       "name": "21ar/open-ui",
-      "stars": 4892
+      "stars": 4920
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 2209
+      "stars": 2428
     },
     {
       "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "stars": 1641
+      "stars": 1825
     }
   ]
 }
