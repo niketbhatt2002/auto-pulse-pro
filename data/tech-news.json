@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-26T02:50:53.557615Z",
+  "updated_at": "2026-12-26T12:16:51.207537Z",
   "stories": [
     {
+      "title": "Show HN: Touch screens for Home Assistant \u2013 esphome / lvgl",
+      "score": 35
+    },
+    {
       "title": "Freenet 1.0",
-      "score": 779
-    },
-    {
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "score": 22
-    },
-    {
-      "title": "Dolphin Progress Release 2612",
-      "score": 47
+      "score": 1211
     },
     {
       "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "score": 185
+      "score": 458
     },
     {
-      "title": "Evil Attractor States in LLMs",
+      "title": "End of an Era",
+      "score": 520
+    },
+    {
+      "title": "Happy Eyeballs v3 in Firefox",
       "score": 84
     }
   ]
