@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T02:22:52.386908Z",
+  "updated_at": "2026-12-27T12:31:20.317051Z",
   "stories": [
     {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "score": 85
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "score": 88
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "score": 160
+    },
+    {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 799
+      "score": 1074
     },
     {
-      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-      "score": 121
-    },
-    {
-      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
-      "score": 132
-    },
-    {
-      "title": "Tell HN: Everyone is building something and no one is using anything",
-      "score": 1345
-    },
-    {
-      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-      "score": 259
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "score": 373
     }
   ]
 }
