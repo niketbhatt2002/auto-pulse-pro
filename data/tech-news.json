@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T15:57:41.351345Z",
+  "updated_at": "2026-12-27T16:44:01.011534Z",
   "stories": [
     {
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "score": 285
-    },
-    {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "score": 68
+      "score": 325
     },
     {
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "score": 55
+      "score": 114
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "score": 108
+    },
+    {
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "score": 41
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
-      "score": 237
-    },
-    {
-      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-      "score": 60
+      "score": 268
     }
   ]
 }
