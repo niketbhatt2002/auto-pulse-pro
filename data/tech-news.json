@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T14:09:39.500079Z",
+  "updated_at": "2026-12-27T14:58:48.289904Z",
   "stories": [
     {
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "score": 177
+      "score": 224
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
-      "score": 163
+      "score": 197
+    },
+    {
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "score": 15
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
-      "score": 183
+      "score": 196
     },
     {
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "score": 415
-    },
-    {
-      "title": "\"Goodbye, World \" A funeral for coding",
-      "score": 52
+      "title": "I spent 4 days trying to fake a human mouse",
+      "score": 122
     }
   ]
 }
