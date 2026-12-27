@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T18:44:50.386074Z",
+  "updated_at": "2026-12-27T21:08:52.300545Z",
   "stories": [
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "score": 119
+      "score": 321
     },
     {
       "title": "Pulling Up the Ladder, Locking Down the Future",
-      "score": 201
+      "score": 472
     },
     {
       "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "score": 220
+      "score": 290
     },
     {
       "title": "New Collision Attacks on SHA-512",
-      "score": 409
+      "score": 471
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "score": 196
+      "score": 258
     }
   ]
 }
