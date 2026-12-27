@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T21:08:52.300545Z",
+  "updated_at": "2026-12-27T23:32:22.318913Z",
   "stories": [
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "score": 321
-    },
-    {
       "title": "Pulling Up the Ladder, Locking Down the Future",
-      "score": 472
+      "score": 804
     },
     {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "score": 290
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "score": 410
+    },
+    {
+      "title": "Everything I know about arithmetic tensor geometry",
+      "score": 85
     },
     {
       "title": "New Collision Attacks on SHA-512",
-      "score": 471
+      "score": 522
     },
     {
-      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "score": 258
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "score": 331
     }
   ]
 }
