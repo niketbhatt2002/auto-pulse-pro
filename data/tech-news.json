@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T12:31:20.317051Z",
+  "updated_at": "2026-12-27T14:09:39.500079Z",
   "stories": [
     {
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "score": 85
+      "score": 177
     },
     {
       "title": "Asahi Linux Progress Linux 7.4",
-      "score": 88
+      "score": 163
     },
     {
       "title": "Dav1d 1.6.0 Concorde",
-      "score": 160
-    },
-    {
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "score": 1074
+      "score": 183
     },
     {
       "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "score": 373
+      "score": 415
+    },
+    {
+      "title": "\"Goodbye, World \" A funeral for coding",
+      "score": 52
     }
   ]
 }
