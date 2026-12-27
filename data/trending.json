@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T14:58:48.907676Z",
+  "updated_at": "2026-12-27T15:57:42.169743Z",
   "repos": [
     {
       "name": "fursonek/smooth",
-      "stars": 7866
+      "stars": 8022
     },
     {
       "name": "yetone/alma",
-      "stars": 6627
+      "stars": 6675
     },
     {
       "name": "21ar/open-ui",
-      "stars": 5242
+      "stars": 5283
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 3895
+      "stars": 3984
     },
     {
       "name": "context-dot-dev/blood-browser",
-      "stars": 2837
+      "stars": 2912
     }
   ]
 }

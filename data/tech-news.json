@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T14:58:48.289904Z",
+  "updated_at": "2026-12-27T15:57:41.351345Z",
   "stories": [
     {
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
-      "score": 224
-    },
-    {
-      "title": "Asahi Linux Progress Linux 7.4",
-      "score": 197
+      "score": 285
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "score": 15
+      "score": 68
     },
     {
-      "title": "Dav1d 1.6.0 Concorde",
-      "score": 196
+      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
+      "score": 55
     },
     {
-      "title": "I spent 4 days trying to fake a human mouse",
-      "score": 122
+      "title": "Asahi Linux Progress Linux 7.4",
+      "score": 237
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "score": 60
     }
   ]
 }
