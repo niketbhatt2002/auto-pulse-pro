@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T02:44:05.986800Z",
+  "updated_at": "2026-12-28T15:22:26.656303Z",
   "stories": [
     {
-      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
-      "score": 132
+      "title": "OpenSSH 10.7 Released",
+      "score": 175
     },
     {
-      "title": "Pulling up the ladder, locking down the future",
-      "score": 1103
+      "title": "SomebodyGPT \u2013 Humans Replace AI",
+      "score": 173
     },
     {
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "score": 56
+      "title": "I'm Exhausted",
+      "score": 1580
     },
     {
-      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-      "score": 45
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "score": 72
     },
     {
-      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "score": 473
+      "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
+      "score": 334
     }
   ]
 }
