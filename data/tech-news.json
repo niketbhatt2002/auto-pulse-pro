@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T15:22:26.656303Z",
+  "updated_at": "2026-12-28T17:27:04.554785Z",
   "stories": [
     {
-      "title": "OpenSSH 10.7 Released",
-      "score": 175
+      "title": "OpenSSH 10.7",
+      "score": 331
     },
     {
-      "title": "SomebodyGPT \u2013 Humans Replace AI",
-      "score": 173
-    },
-    {
-      "title": "I'm Exhausted",
-      "score": 1580
+      "title": "Claymation with Three.js",
+      "score": 57
     },
     {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "score": 72
+      "score": 139
     },
     {
-      "title": "Anthropic is stealing researchers' work worldwide\u2013and banning their accounts",
-      "score": 334
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "score": 938
+    },
+    {
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "score": 78
     }
   ]
 }

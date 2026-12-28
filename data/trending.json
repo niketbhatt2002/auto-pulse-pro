@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T15:22:27.361100Z",
+  "updated_at": "2026-12-28T17:27:05.211027Z",
   "repos": [
     {
       "name": "fursonek/smooth",
-      "stars": 10173
+      "stars": 10332
     },
     {
       "name": "yetone/alma",
-      "stars": 7581
+      "stars": 7628
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 5383
+      "stars": 5524
     },
     {
       "name": "context-dot-dev/blood-browser",
-      "stars": 3959
+      "stars": 4051
     },
     {
-      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "stars": 3296
+      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "stars": 2613
     }
   ]
 }
