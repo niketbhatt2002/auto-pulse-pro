@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T17:27:04.554785Z",
+  "updated_at": "2026-12-28T18:23:38.396676Z",
   "stories": [
     {
-      "title": "OpenSSH 10.7",
-      "score": 331
+      "title": "Claymation with Three.js",
+      "score": 189
     },
     {
-      "title": "Claymation with Three.js",
-      "score": 57
+      "title": "OpenSSH 10.7",
+      "score": 367
+    },
+    {
+      "title": "Major Breach of Ansible's Official Registry",
+      "score": 54
     },
     {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-      "score": 139
+      "score": 179
     },
     {
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "score": 938
-    },
-    {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "score": 78
+      "score": 1140
     }
   ]
 }
