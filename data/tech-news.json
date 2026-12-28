@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-27T23:32:22.318913Z",
+  "updated_at": "2026-12-28T02:44:05.986800Z",
   "stories": [
     {
-      "title": "Pulling Up the Ladder, Locking Down the Future",
-      "score": 804
+      "title": "M4 Max on Linux: up to 2.8\u00d7 the battery life",
+      "score": 132
+    },
+    {
+      "title": "Pulling up the ladder, locking down the future",
+      "score": 1103
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "score": 56
+    },
+    {
+      "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+      "score": 45
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-      "score": 410
-    },
-    {
-      "title": "Everything I know about arithmetic tensor geometry",
-      "score": 85
-    },
-    {
-      "title": "New Collision Attacks on SHA-512",
-      "score": 522
-    },
-    {
-      "title": "Nvidia's AI chips use 6\u20139% of world EUV capacity, up from 1% in 2023",
-      "score": 331
+      "score": 473
     }
   ]
 }
