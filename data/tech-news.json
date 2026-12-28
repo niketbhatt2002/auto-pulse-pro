@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T21:19:59.291623Z",
+  "updated_at": "2026-12-28T23:41:27.545799Z",
   "stories": [
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "score": 190
+      "title": "Time to DeClaude",
+      "score": 849
     },
     {
-      "title": "Time to DeClaude",
-      "score": 144
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 471
     },
     {
       "title": "Check if Claude's trojan ran on your device",
-      "score": 103
+      "score": 483
+    },
+    {
+      "title": "Fraude \u2013 Anthropic Wall of Shame",
+      "score": 229
     },
     {
       "title": "What will enter the public domain in 2027?",
-      "score": 126
-    },
-    {
-      "title": "Claymation with Three.js",
-      "score": 445
+      "score": 228
     }
   ]
 }
