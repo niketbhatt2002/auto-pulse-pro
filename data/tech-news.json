@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-28T20:27:48.594007Z",
+  "updated_at": "2026-12-28T21:19:59.291623Z",
   "stories": [
     {
-      "title": "Claymation with Three.js",
-      "score": 395
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "score": 190
     },
     {
-      "title": "Major breach of Ansible's official registry",
-      "score": 270
+      "title": "Time to DeClaude",
+      "score": 144
+    },
+    {
+      "title": "Check if Claude's trojan ran on your device",
+      "score": 103
     },
     {
       "title": "What will enter the public domain in 2027?",
-      "score": 68
+      "score": 126
     },
     {
-      "title": "OpenSSH 10.7",
-      "score": 433
-    },
-    {
-      "title": "Mosquito biting preferences at a large music festival",
-      "score": 12
+      "title": "Claymation with Three.js",
+      "score": 445
     }
   ]
 }
