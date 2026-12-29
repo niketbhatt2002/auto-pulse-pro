@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T17:37:52.311004Z",
+  "updated_at": "2026-12-29T18:29:17.977584Z",
   "stories": [
     {
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "score": 793
+      "score": 937
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "score": 153
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "score": 515
+      "score": 229
     },
     {
       "title": "Europe's Electricity, Live",
-      "score": 43
+      "score": 131
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "score": 549
     },
     {
       "title": "Building language models from scratch [video]",
-      "score": 40
+      "score": 91
     }
   ]
 }
