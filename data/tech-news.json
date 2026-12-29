@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T00:48:43.778954Z",
+  "updated_at": "2026-12-29T02:49:15.614031Z",
   "stories": [
     {
+      "title": "Claymation with Three.js",
+      "score": 637
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "score": 315
+    },
+    {
       "title": "Time to DeClaude",
-      "score": 1045
+      "score": 1294
     },
     {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "score": 549
+      "title": "Major breach of Ansible's official registry",
+      "score": 456
     },
     {
-      "title": "Check if Claude's trojan ran on your device",
-      "score": 599
-    },
-    {
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "score": 116
-    },
-    {
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "score": 336
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "score": 118
     }
   ]
 }
