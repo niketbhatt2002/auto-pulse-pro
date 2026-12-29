@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T16:07:47.103520Z",
+  "updated_at": "2026-12-29T17:01:03.620704Z",
   "stories": [
     {
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "score": 504
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "score": 426
-    },
-    {
-      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "score": 125
-    },
-    {
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "score": 66
+      "score": 685
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "score": 13
+      "score": 105
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "score": 479
+    },
+    {
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "score": 97
+    },
+    {
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "score": 150
     }
   ]
 }
