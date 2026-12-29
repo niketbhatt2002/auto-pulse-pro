@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T21:05:47.282018Z",
+  "updated_at": "2026-12-29T22:29:33.496980Z",
   "stories": [
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "score": 1300
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 385
     },
     {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 124
+      "title": "Unauthorized exfiltration from a testing environment",
+      "score": 1402
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "score": 99
     },
     {
       "title": "Europe's Electricity, Live",
-      "score": 388
+      "score": 476
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "score": 352
-    },
-    {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "score": 662
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "score": 83
     }
   ]
 }
