@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T14:24:49.785179Z",
+  "updated_at": "2026-12-29T15:34:13.084641Z",
   "stories": [
     {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "score": 362
+    },
+    {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "score": 311
+      "score": 395
     },
     {
       "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
-      "score": 39
+      "score": 95
     },
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "score": 24
-    },
-    {
-      "title": "Those times the US military tried to shoot down the planet Venus",
-      "score": 132
+      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
+      "score": 38
     },
     {
       "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
-      "score": 59
+      "score": 86
     }
   ]
 }
