@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T17:01:03.620704Z",
+  "updated_at": "2026-12-29T17:37:52.311004Z",
   "stories": [
     {
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "score": 685
+      "score": 793
     },
     {
       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "score": 105
+      "score": 153
     },
     {
       "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "score": 479
+      "score": 515
     },
     {
-      "title": "Show HN: Kanti TTS \u2013 254KB CPU-Only, Open-Source Neural TTS Model",
-      "score": 97
+      "title": "Europe's Electricity, Live",
+      "score": 43
     },
     {
-      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-      "score": 150
+      "title": "Building language models from scratch [video]",
+      "score": 40
     }
   ]
 }
