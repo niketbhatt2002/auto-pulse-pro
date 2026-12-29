@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T02:49:15.614031Z",
+  "updated_at": "2026-12-29T04:35:48.585167Z",
   "stories": [
     {
+      "title": "Humane",
+      "score": 96
+    },
+    {
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "score": 24
+    },
+    {
       "title": "Claymation with Three.js",
-      "score": 637
+      "score": 720
     },
     {
       "title": "What will enter the public domain in 2027?",
-      "score": 315
+      "score": 360
     },
     {
-      "title": "Time to DeClaude",
-      "score": 1294
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "score": 456
-    },
-    {
-      "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "score": 118
+      "title": "The Mind of a DeepSeek Engineer",
+      "score": 381
     }
   ]
 }
