@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T18:29:18.670015Z",
+  "updated_at": "2026-12-29T21:05:48.257064Z",
   "repos": [
     {
       "name": "fursonek/smooth",
-      "stars": 11838
+      "stars": 11927
     },
     {
       "name": "yetone/alma",
-      "stars": 8020
+      "stars": 8026
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 6665
+      "stars": 6768
     },
     {
       "name": "context-dot-dev/blood-browser",
-      "stars": 4806
+      "stars": 4886
     },
     {
-      "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
-      "stars": 3400
+      "name": "LiteLoaderCC/LiteloaderCC",
+      "stars": 3074
     }
   ]
 }
