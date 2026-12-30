@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T03:22:22.911730Z",
+  "updated_at": "2026-12-30T13:31:53.868139Z",
   "stories": [
     {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "score": 500
+    },
+    {
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 811
+      "score": 1210
     },
     {
-      "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "score": 161
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "score": 53
     },
     {
-      "title": "Ask HN: Best short but information dense books?",
-      "score": 350
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "score": 105
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "score": 1566
-    },
-    {
-      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
-      "score": 17
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "score": 109
     }
   ]
 }
