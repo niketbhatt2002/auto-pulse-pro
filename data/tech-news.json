@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T17:22:58.446308Z",
+  "updated_at": "2026-12-30T18:14:26.624399Z",
   "stories": [
     {
       "title": "Ladybird is now available for Windows",
-      "score": 160
+      "score": 331
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
-      "score": 54
+      "score": 169
+    },
+    {
+      "title": "Embracing USB-C",
+      "score": 59
     },
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "score": 870
+      "score": 909
     },
     {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "score": 272
-    },
-    {
-      "title": "Debunking the cats vs. snakes response time myth",
-      "score": 61
+      "score": 294
     }
   ]
 }
