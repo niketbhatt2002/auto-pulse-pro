@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T01:13:32.654723Z",
+  "updated_at": "2026-12-30T03:22:22.911730Z",
   "stories": [
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 688
+      "score": 811
     },
     {
       "title": "Happy 17th Birthday to Krebsonsecurity.com",
-      "score": 86
+      "score": 161
     },
     {
       "title": "Ask HN: Best short but information dense books?",
-      "score": 269
+      "score": 350
     },
     {
       "title": "Unauthorized exfiltration from a testing environment",
-      "score": 1515
+      "score": 1566
     },
     {
-      "title": "Why is everyone making the same game?",
-      "score": 250
+      "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "score": 17
     }
   ]
 }
