@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T13:31:53.868139Z",
+  "updated_at": "2026-12-30T14:51:01.162090Z",
   "stories": [
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "score": 500
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 1210
-    },
-    {
-      "title": "Why is it so hard to buy things that work? (2022)",
-      "score": 53
+      "score": 636
     },
     {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "score": 105
+      "score": 167
     },
     {
-      "title": "A fast, formally verified, and trustworthy Wasm compiler",
-      "score": 109
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 1249
+    },
+    {
+      "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+      "score": 19
+    },
+    {
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "score": 32
     }
   ]
 }
