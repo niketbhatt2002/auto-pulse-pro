@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-29T22:29:33.496980Z",
+  "updated_at": "2026-12-30T01:13:32.654723Z",
   "stories": [
     {
       "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 385
+      "score": 688
     },
     {
-      "title": "Unauthorized exfiltration from a testing environment",
-      "score": 1402
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "score": 86
     },
     {
       "title": "Ask HN: Best short but information dense books?",
-      "score": 99
+      "score": 269
     },
     {
-      "title": "Europe's Electricity, Live",
-      "score": 476
+      "title": "Unauthorized exfiltration from a testing environment",
+      "score": 1515
     },
     {
-      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-      "score": 83
+      "title": "Why is everyone making the same game?",
+      "score": 250
     }
   ]
 }
