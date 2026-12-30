@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T16:53:08.664806Z",
+  "updated_at": "2026-12-30T17:22:59.142336Z",
   "repos": [
     {
       "name": "fursonek/smooth",
-      "stars": 12978
+      "stars": 12992
     },
     {
       "name": "yetone/alma",
-      "stars": 8241
+      "stars": 8244
     },
     {
       "name": "anomalyco/bloodshot",
-      "stars": 7465
+      "stars": 7482
     },
     {
       "name": "context-dot-dev/blood-browser",
-      "stars": 5365
+      "stars": 5377
     },
     {
       "name": "zhinea/tinydroid",
-      "stars": 3409
+      "stars": 3424
     }
   ]
 }
