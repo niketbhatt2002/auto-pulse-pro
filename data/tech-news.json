@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T14:51:01.162090Z",
+  "updated_at": "2026-12-30T15:42:13.480425Z",
   "stories": [
     {
       "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-      "score": 636
+      "score": 733
     },
     {
       "title": "Show HN: Websites that closed for the holidays for security reasons",
-      "score": 167
-    },
-    {
-      "title": "A 26-year-old glibc bug that gives you root without a password",
-      "score": 1249
+      "score": 213
     },
     {
       "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-      "score": 19
+      "score": 46
     },
     {
-      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-      "score": 32
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "score": 1281
+    },
+    {
+      "title": "Debunking the cats vs. snakes response time myth",
+      "score": 20
     }
   ]
 }
