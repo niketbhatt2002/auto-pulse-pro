@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T13:47:21.346406Z",
+  "updated_at": "2026-12-31T15:00:29.828883Z",
   "stories": [
     {
       "title": "Claude Sift Beacon Evidence",
-      "score": 667
-    },
-    {
-      "title": "Tell HN: Happy New Year",
-      "score": 280
+      "score": 849
     },
     {
       "title": "Performance Prompts",
-      "score": 46
+      "score": 91
     },
     {
-      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-      "score": 121
+      "title": "Tell HN: Happy New Year",
+      "score": 343
     },
     {
-      "title": "4chan has now banned real pornography site-wide",
-      "score": 37
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "score": 13
+    },
+    {
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "score": 9
     }
   ]
 }
