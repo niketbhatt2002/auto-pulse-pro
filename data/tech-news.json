@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T00:54:39.005920Z",
+  "updated_at": "2026-12-31T03:31:23.212557Z",
   "stories": [
     {
       "title": "NIST \u2013 Cryptographic Algorithm Transitions",
-      "score": 222
+      "score": 358
     },
     {
       "title": "Ladybird is now available for Windows",
-      "score": 880
+      "score": 973
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
-      "score": 702
+      "score": 802
     },
     {
-      "title": "Cryptography's Main-Character-Syndrome Problem",
-      "score": 117
+      "title": "Vegetables are now half as nutritious than 60 years ago",
+      "score": 197
     },
     {
-      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
-      "score": 86
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "score": 139
     }
   ]
 }
