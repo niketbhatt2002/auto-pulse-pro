@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T22:32:51.171137Z",
+  "updated_at": "2026-12-31T00:54:39.005920Z",
   "stories": [
     {
+      "title": "NIST \u2013 Cryptographic Algorithm Transitions",
+      "score": 222
+    },
+    {
       "title": "Ladybird is now available for Windows",
-      "score": 761
+      "score": 880
     },
     {
       "title": "How LLMs work, an intuitive and visual guide",
-      "score": 566
+      "score": 702
     },
     {
       "title": "Cryptography's Main-Character-Syndrome Problem",
-      "score": 34
+      "score": 117
     },
     {
-      "title": "RSS is the best social media network/platform/protocol, here's why",
-      "score": 214
-    },
-    {
-      "title": "Down the USB-C rabbit hole",
-      "score": 252
+      "title": "BBB(3, 3) > 10 \u2191\u2191\u2191 3",
+      "score": 86
     }
   ]
 }

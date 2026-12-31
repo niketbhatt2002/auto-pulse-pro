@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-30T22:32:51.910363Z",
+  "updated_at": "2026-12-31T00:54:39.785042Z",
   "repos": [
     {
-      "name": "fursonek/smooth",
-      "stars": 13142
-    },
-    {
-      "name": "yetone/alma",
-      "stars": 8262
-    },
-    {
       "name": "anomalyco/bloodshot",
-      "stars": 7679
+      "stars": 7735
     },
     {
       "name": "context-dot-dev/blood-browser",
-      "stars": 5496
+      "stars": 5534
     },
     {
       "name": "zhinea/tinydroid",
-      "stars": 3600
+      "stars": 3654
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "stars": 3360
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 2689
     }
   ]
 }
