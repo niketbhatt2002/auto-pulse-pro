@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T17:02:31.273004Z",
+  "updated_at": "2026-12-31T17:36:47.274319Z",
   "stories": [
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "score": 528
+      "score": 661
+    },
+    {
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "score": 32
     },
     {
       "title": "Claude Sift Beacon Evidence",
-      "score": 1076
+      "score": 1140
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "score": 112
+      "title": "Nimony 6.0.0 \u2013 The final evolution of Nim",
+      "score": 40
     },
     {
       "title": "Niri 26.12 Released",
-      "score": 76
-    },
-    {
-      "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
-      "score": 45
+      "score": 95
     }
   ]
 }
