@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T15:00:29.828883Z",
+  "updated_at": "2026-12-31T15:54:42.267627Z",
   "stories": [
     {
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "score": 224
+    },
+    {
       "title": "Claude Sift Beacon Evidence",
-      "score": 849
-    },
-    {
-      "title": "Performance Prompts",
-      "score": 91
-    },
-    {
-      "title": "Tell HN: Happy New Year",
-      "score": 343
-    },
-    {
-      "title": "JD.com to train 100k engineers to run robots remotely",
-      "score": 13
+      "score": 956
     },
     {
       "title": "\"Good Enough\" Local Inference on Mac",
-      "score": 9
+      "score": 65
+    },
+    {
+      "title": "JD.com to train 100k engineers to run robots remotely",
+      "score": 43
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "score": 30
     }
   ]
 }
