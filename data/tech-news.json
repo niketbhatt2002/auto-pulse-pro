@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T22:21:07.980961Z",
+  "updated_at": "2027-01-01T01:15:09.233327Z",
   "stories": [
     {
+      "title": "What Do People Do All Day?",
+      "score": 91
+    },
+    {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "score": 333
+      "score": 549
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "score": 119
     },
     {
       "title": "Claude Sift Beacon Evidence",
-      "score": 480
+      "score": 632
     },
     {
-      "title": "Grok 5",
-      "score": 359
-    },
-    {
-      "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
-      "score": 34
-    },
-    {
-      "title": "ChatGPT Desktop uploads local code with training and analytics off",
-      "score": 1208
+      "title": "The $25B Eigenvector [pdf]",
+      "score": 24
     }
   ]
 }

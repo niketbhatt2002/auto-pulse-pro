@@ -1,25 +1,25 @@
 {
-  "updated_at": "2026-12-31T22:21:08.666198Z",
+  "updated_at": "2027-01-01T01:15:09.839435Z",
   "repos": [
     {
-      "name": "anomalyco/bloodshot",
-      "stars": 8454
-    },
-    {
-      "name": "context-dot-dev/blood-browser",
-      "stars": 5888
-    },
-    {
       "name": "zhinea/tinydroid",
-      "stars": 4337
+      "stars": 4399
     },
     {
       "name": "everettjf/PocketNT",
-      "stars": 4261
+      "stars": 4339
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
-      "stars": 3763
+      "stars": 3888
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "stars": 3281
+    },
+    {
+      "name": "constantterm/gln",
+      "stars": 2986
     }
   ]
 }
