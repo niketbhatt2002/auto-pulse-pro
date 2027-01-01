@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-01T21:12:00.684636Z",
+  "updated_at": "2027-01-01T22:28:55.399613Z",
   "stories": [
     {
       "title": "TRELLIS.3",
-      "score": 428
+      "score": 534
     },
     {
-      "title": "OoOpsie: A new project from Matt Godbolt",
-      "score": 250
+      "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
+      "score": 87
     },
     {
-      "title": "localhost has automatic subdomains",
-      "score": 745
-    },
-    {
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "score": 184
+      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
+      "score": 67
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
-      "score": 282
+      "score": 367
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "score": 805
     }
   ]
 }
