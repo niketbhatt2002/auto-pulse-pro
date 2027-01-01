@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-01T18:42:19.189609Z",
+  "updated_at": "2027-01-01T21:12:00.684636Z",
   "stories": [
     {
       "title": "TRELLIS.3",
-      "score": 189
+      "score": 428
+    },
+    {
+      "title": "OoOpsie: A new project from Matt Godbolt",
+      "score": 250
     },
     {
       "title": "localhost has automatic subdomains",
-      "score": 626
+      "score": 745
     },
     {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "score": 85
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "score": 184
     },
     {
       "title": "What if the bottleneck is software demand, not supply?",
-      "score": 140
-    },
-    {
-      "title": "Chongqing on Cyberpunk 35mm",
-      "score": 92
+      "score": 282
     }
   ]
 }
