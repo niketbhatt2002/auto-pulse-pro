@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-01T15:31:08.729229Z",
+  "updated_at": "2027-01-01T16:16:12.292044Z",
   "stories": [
     {
       "title": "localhost has automatic subdomains",
-      "score": 300
+      "score": 415
+    },
+    {
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "score": 85
     },
     {
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "score": 796
+      "score": 860
     },
     {
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "score": 833
+      "title": "The frustrations of Show HN in the AI age",
+      "score": 31
     },
     {
-      "title": "Tell HN: You can't ever change your Anthropic email",
-      "score": 205
-    },
-    {
-      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "score": 379
+      "title": "Public Domain Day 2027 in Literature",
+      "score": 27
     }
   ]
 }
