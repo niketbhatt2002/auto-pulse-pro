@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-02T12:54:25.178032Z",
+  "updated_at": "2027-01-02T14:13:18.069531Z",
   "stories": [
     {
-      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
-      "score": 66
+      "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
+      "score": 44
+    },
+    {
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "score": 74
     },
     {
       "title": "Stewart Brand has died",
-      "score": 618
+      "score": 671
     },
     {
       "title": "Blood language: More sweat and tears than proper benchmarking",
-      "score": 395
+      "score": 478
     },
     {
-      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
-      "score": 126
-    },
-    {
-      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
-      "score": 18
+      "title": "Semaglutide linked to 5 kg weight loss but no increase in daily steps",
+      "score": 19
     }
   ]
 }

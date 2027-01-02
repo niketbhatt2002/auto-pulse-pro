@@ -1,17 +1,17 @@
 {
-  "updated_at": "2027-01-02T12:54:25.854669Z",
+  "updated_at": "2027-01-02T14:13:18.624484Z",
   "repos": [
     {
       "name": "zhinea/tinydroid",
-      "stars": 5929
+      "stars": 5985
     },
     {
       "name": "DeadInternetStudios/wet-pixels",
-      "stars": 5737
+      "stars": 5871
     },
     {
       "name": "NarYuki/Droidmony",
-      "stars": 3802
+      "stars": 3826
     },
     {
       "name": "constantterm/gln",
@@ -19,7 +19,7 @@
     },
     {
       "name": "colombo-77/Trapman",
-      "stars": 2959
+      "stars": 3041
     }
   ]
 }
