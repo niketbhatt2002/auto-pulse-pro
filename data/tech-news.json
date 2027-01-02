@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-02T14:59:04.208546Z",
+  "updated_at": "2027-01-02T16:02:45.734302Z",
   "stories": [
     {
       "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
-      "score": 100
+      "score": 154
     },
     {
       "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
-      "score": 136
+      "score": 223
+    },
+    {
+      "title": "Old Dell Optiplex running 27B model at 15 tps",
+      "score": 24
     },
     {
       "title": "Stewart Brand has died",
-      "score": 711
-    },
-    {
-      "title": "I don't get the 'Weight-Space Programming' hype",
-      "score": 17
+      "score": 762
     },
     {
       "title": "Blood language: More sweat and tears than proper benchmarking",
-      "score": 527
+      "score": 587
     }
   ]
 }
