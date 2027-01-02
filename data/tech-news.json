@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-02T01:06:18.415631Z",
+  "updated_at": "2027-01-02T03:14:15.722702Z",
   "stories": [
     {
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "score": 212
+      "score": 328
     },
     {
       "title": "TRELLIS.3",
-      "score": 664
+      "score": 712
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "score": 38
     },
     {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "score": 154
+      "score": 180
     },
     {
-      "title": "Vim flaw allows Linux, macOS command execution when opening files",
-      "score": 90
-    },
-    {
-      "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "score": 141
+      "title": "OpenAudible has been discontinued",
+      "score": 41
     }
   ]
 }
