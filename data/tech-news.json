@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-02T16:02:45.734302Z",
+  "updated_at": "2027-01-02T16:41:57.868152Z",
   "stories": [
     {
       "title": "CoMaps release 2026.12.27 \u2013 Indoor maps",
-      "score": 154
+      "score": 200
     },
     {
       "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
-      "score": 223
+      "score": 273
     },
     {
       "title": "Old Dell Optiplex running 27B model at 15 tps",
-      "score": 24
+      "score": 50
+    },
+    {
+      "title": "France Wants More ID Checks. Its ID Agency Just Got Hacked. Again",
+      "score": 101
     },
     {
       "title": "Stewart Brand has died",
-      "score": 762
-    },
-    {
-      "title": "Blood language: More sweat and tears than proper benchmarking",
-      "score": 587
+      "score": 792
     }
   ]
 }
