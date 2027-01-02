@@ -1,25 +1,25 @@
 {
-  "updated_at": "2027-01-01T22:28:55.399613Z",
+  "updated_at": "2027-01-02T01:06:18.415631Z",
   "stories": [
     {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "score": 212
+    },
+    {
       "title": "TRELLIS.3",
-      "score": 534
+      "score": 664
     },
     {
       "title": "Show HN: OoOpsie \u2013 Out-of-order pipeline simulator and interactive explorer",
-      "score": 87
+      "score": 154
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "score": 90
     },
     {
       "title": "The 1931 Joy of Cooking\u2019s ePub is ready for your phone or e-reader",
-      "score": 67
-    },
-    {
-      "title": "What if the bottleneck is software demand, not supply?",
-      "score": 367
-    },
-    {
-      "title": "localhost has automatic subdomains",
-      "score": 805
+      "score": 141
     }
   ]
 }
